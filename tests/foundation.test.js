@@ -1,0 +1,15 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {registry,series,text} from '../packages/core.js';import {runtime} from '../packages/runtime.js';import {authorize,safeJson} from '../packages/security.js';import {localAgent} from '../packages/ai.js';import {discord} from '../packages/discord.js';import {dispatcher} from '../packages/mcp.js';import {step} from '../packages/game.js';import {cube} from '../packages/graphics.js';import {memoryStore} from '../packages/database.js';import {workflow} from '../packages/automation.js';import {pluginHost} from '../packages/sdk.js';import {route} from '../packages/api.js';
+test('core',()=>{assert.equal(text(' a '),'a');const r=registry();r.register('a',1);assert.equal(r.get('a'),1);assert.throws(()=>r.register('a',2));});
+test('series',async()=>{assert.deepEqual(await series([1,2],x=>x*2),[2,4]);await assert.rejects(series([1,2],x=>x,1));});
+test('runtime',()=>{assert.equal(runtime(),'node');assert.equal(runtime({Deno:{version:{}}}),'deno');assert.equal(runtime({Bun:{version:'x'}}),'bun');assert.equal(runtime({}),'browser');});
+test('security',()=>{assert.throws(()=>authorize('write',['read']));assert.throws(()=>safeJson('{}',1));assert.deepEqual(safeJson('{}'),{});});
+test('agent',async()=>{const a=localAgent(1);assert.equal((await a.run('hello')).externalCalls,0);await assert.rejects(a.run('again'));});
+test('discord',()=>{assert.deepEqual(discord({type:1}),{type:1});assert.equal(discord({type:2,data:{name:'ping'}}).data.content,'Pong!');assert.throws(()=>discord({type:2}));});
+test('dispatcher',async()=>{const d=dispatcher();d.register('echo',x=>x);assert.equal((await d.dispatch({jsonrpc:'2.0',id:1,method:'tools/list'})).result.tools[0].name,'echo');assert.equal((await d.dispatch({jsonrpc:'2.0',id:2,method:'tools/call',params:{name:'echo',arguments:{x:1}}})).result.content[0].text,'{"x":1}');assert.equal((await d.dispatch({jsonrpc:'2.0',id:3,method:'unknown'})).error.code,-32601);});
+test('game',()=>{assert.deepEqual(step({x:99,y:0},{x:1,y:-1},.1),{x:100,y:0});assert.throws(()=>step({x:0,y:0},{x:1,y:1},1));});
+test('graphics adapter contract, not GPU',()=>{class BoxGeometry{constructor(...size){this.size=size;}}class MeshStandardMaterial{}class Mesh{constructor(g){this.g=g;}}assert.deepEqual(cube({BoxGeometry,MeshStandardMaterial,Mesh}).g.size,[1,1,1]);});
+test('store',()=>{const s=memoryStore(1);const v={x:1};s.set('a',v);v.x=2;assert.equal(s.get('a').x,1);assert.throws(()=>s.set('b',2));});
+test('workflow',async()=>assert.deepEqual(await workflow([{name:'one',run:()=>1}]),[{name:'one',result:1}]));
+test('sdk',async()=>{const h=pluginHost(['ok']);h.install({name:'ok',run:x=>x});assert.equal(await h.invoke('ok',2),2);await assert.rejects(h.invoke('bad',2));});
+test('api',async()=>{assert.equal((await route(new Request('http://localhost/health')).json()).status,'ok');assert.equal(route(new Request('http://localhost/missing')).status,404);assert.equal(route(new Request('http://localhost/health',{method:'POST'})).status,405);});

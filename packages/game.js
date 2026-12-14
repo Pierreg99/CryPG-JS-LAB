@@ -1,0 +1,1 @@
+export function step(p,i,dt){if(![p.x,p.y,i.x,i.y,dt].every(Number.isFinite)||dt<0||dt>.25)throw new RangeError('Invalid step');const c=n=>Math.max(-1,Math.min(1,n));const b=n=>Math.max(0,Math.min(100,n));return {x:b(p.x+c(i.x)*dt*60),y:b(p.y+c(i.y)*dt*60)};}
