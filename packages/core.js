@@ -1,0 +1,3 @@
+export function text(value,max=256){if(typeof value!=='string'||!value.trim()||value.length>max)throw new TypeError('Invalid text');return value.trim();}
+export function registry(){const m=new Map();return {register(name,value){name=text(name,80);if(m.has(name))throw new Error('Duplicate');m.set(name,value);},get:name=>m.get(name),names:()=>[...m.keys()]};}
+export async function series(items,fn,limit=10){if(!Array.isArray(items)||!Number.isSafeInteger(limit)||limit<1||limit>100||items.length>limit)throw new RangeError('Task budget');const out=[];for(const item of items)out.push(await fn(item));return out;}

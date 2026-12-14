@@ -1,0 +1,13 @@
+![CryPG JS Lab](assets/banner.svg)
+
+[![QUICKSTART](assets/icons/start.svg)](#quickstart) [![100 PHASES](assets/icons/roadmap.svg)](ROADMAP.md) [![JS STUDIO](assets/icons/studio.svg)](apps/studio/) [![AGENT CENTER](assets/icons/agents.svg)](AGENTS.md) [![DE MASTERCLASS](assets/icons/de.svg)](masterclass/de/) [![EN MASTERCLASS](assets/icons/en.svg)](masterclass/en/)
+
+# CryPG-JS-LAB — Deutsch
+[English](README.md) · [100 Phasen](ROADMAP.md)
+
+**Grundlagenversion, keine Produktionsfreigabe.** Lokaler Kern, API, Studio, CLI, Offline-Agent und vertrauenswürdige Plugins. Frameworks, externe Dienste und native Apps bleiben offen.
+
+## Quickstart
+Node.js ab 22: `npm run check`, `npm test`, `npm start`. Studio: http://127.0.0.1:3000. Keine API-Schlüssel erforderlich.
+
+[Masterclass](masterclass/de/) · [Sicherheit](SECURITY.md) · [Architektur](docs/architecture.md)

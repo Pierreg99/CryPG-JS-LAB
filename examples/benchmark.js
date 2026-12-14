@@ -1,0 +1,1 @@
+import {step} from '../packages/game.js';const t=performance.now();let p={x:0,y:0};for(let i=0;i<100000;i++)p=step(p,{x:1,y:1},.016);console.log(JSON.stringify({iterations:100000,elapsedMs:performance.now()-t,final:p}));

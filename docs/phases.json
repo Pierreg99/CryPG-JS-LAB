@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "area": "Core",
+    "task": "Registry and validation",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 2,
+    "area": "Core",
+    "task": "ESM exports",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 3,
+    "area": "Core",
+    "task": "Async task budget",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 4,
+    "area": "Core",
+    "task": "CommonJS bridge",
+    "status": "PLANNED"
+  },
+  {
+    "id": 5,
+    "area": "Core",
+    "task": "Language exercises",
+    "status": "PLANNED"
+  },
+  {
+    "id": 6,
+    "area": "Runtime",
+    "task": "Detection",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 7,
+    "area": "Runtime",
+    "task": "Node HTTP entry",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 8,
+    "area": "Runtime",
+    "task": "Deno HTTP entry",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 9,
+    "area": "Runtime",
+    "task": "Bun HTTP entry",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 10,
+    "area": "Runtime",
+    "task": "Real runtime matrix",
+    "status": "PLANNED"
+  },
+  {
+    "id": 11,
+    "area": "Frontend",
+    "task": "Responsive studio",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 12,
+    "area": "Frontend",
+    "task": "JSON formatter",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 13,
+    "area": "Frontend",
+    "task": "React",
+    "status": "PLANNED"
+  },
+  {
+    "id": 14,
+    "area": "Frontend",
+    "task": "Vue",
+    "status": "PLANNED"
+  },
+  {
+    "id": 15,
+    "area": "Frontend",
+    "task": "Angular Svelte Solid",
+    "status": "PLANNED"
+  },
+  {
+    "id": 16,
+    "area": "Backend",
+    "task": "Local HTTP server",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 17,
+    "area": "Backend",
+    "task": "Static allowlist",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 18,
+    "area": "Backend",
+    "task": "Express",
+    "status": "PLANNED"
+  },
+  {
+    "id": 19,
+    "area": "Backend",
+    "task": "Fastify",
+    "status": "PLANNED"
+  },
+  {
+    "id": 20,
+    "area": "Backend",
+    "task": "NestJS Hono",
+    "status": "PLANNED"
+  },
+  {
+    "id": 21,
+    "area": "Bots",
+    "task": "Discord pure handler",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 22,
+    "area": "Bots",
+    "task": "Signature verification",
+    "status": "PLANNED"
+  },
+  {
+    "id": 23,
+    "area": "Bots",
+    "task": "Live sandbox",
+    "status": "PLANNED"
+  },
+  {
+    "id": 24,
+    "area": "Bots",
+    "task": "Telegram",
+    "status": "PLANNED"
+  },
+  {
+    "id": 25,
+    "area": "Bots",
+    "task": "GitHub bot",
+    "status": "PLANNED"
+  },
+  {
+    "id": 26,
+    "area": "AI and MCP",
+    "task": "Offline agent",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 27,
+    "area": "AI and MCP",
+    "task": "Local JSON-RPC tools",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 28,
+    "area": "AI and MCP",
+    "task": "MCP transport and lifecycle",
+    "status": "PLANNED"
+  },
+  {
+    "id": 29,
+    "area": "AI and MCP",
+    "task": "Provider approval and costs",
+    "status": "PLANNED"
+  },
+  {
+    "id": 30,
+    "area": "AI and MCP",
+    "task": "Live provider evaluation",
+    "status": "PLANNED"
+  },
+  {
+    "id": 31,
+    "area": "Games",
+    "task": "Movement simulation",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 32,
+    "area": "Games",
+    "task": "Game loop and input",
+    "status": "PLANNED"
+  },
+  {
+    "id": 33,
+    "area": "Games",
+    "task": "Phaser",
+    "status": "PLANNED"
+  },
+  {
+    "id": 34,
+    "area": "Games",
+    "task": "Babylon Pixi",
+    "status": "PLANNED"
+  },
+  {
+    "id": 35,
+    "area": "Games",
+    "task": "Game acceptance",
+    "status": "PLANNED"
+  },
+  {
+    "id": 36,
+    "area": "Desktop",
+    "task": "Desktop design",
+    "status": "PLANNED"
+  },
+  {
+    "id": 37,
+    "area": "Desktop",
+    "task": "Electron",
+    "status": "PLANNED"
+  },
+  {
+    "id": 38,
+    "area": "Desktop",
+    "task": "Tauri",
+    "status": "PLANNED"
+  },
+  {
+    "id": 39,
+    "area": "Desktop",
+    "task": "Installers",
+    "status": "PLANNED"
+  },
+  {
+    "id": 40,
+    "area": "Desktop",
+    "task": "Native tests",
+    "status": "PLANNED"
+  },
+  {
+    "id": 41,
+    "area": "Mobile",
+    "task": "Responsive baseline",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 42,
+    "area": "Mobile",
+    "task": "Capacitor",
+    "status": "PLANNED"
+  },
+  {
+    "id": 43,
+    "area": "Mobile",
+    "task": "React Native",
+    "status": "PLANNED"
+  },
+  {
+    "id": 44,
+    "area": "Mobile",
+    "task": "Expo",
+    "status": "PLANNED"
+  },
+  {
+    "id": 45,
+    "area": "Mobile",
+    "task": "Device tests",
+    "status": "PLANNED"
+  },
+  {
+    "id": 46,
+    "area": "Graphics",
+    "task": "Injected Three.js adapter",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 47,
+    "area": "Graphics",
+    "task": "Real scene",
+    "status": "PLANNED"
+  },
+  {
+    "id": 48,
+    "area": "Graphics",
+    "task": "WebGL tests",
+    "status": "PLANNED"
+  },
+  {
+    "id": 49,
+    "area": "Graphics",
+    "task": "WebGPU fallback",
+    "status": "PLANNED"
+  },
+  {
+    "id": 50,
+    "area": "Graphics",
+    "task": "WebXR",
+    "status": "PLANNED"
+  },
+  {
+    "id": 51,
+    "area": "API",
+    "task": "Health and errors",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 52,
+    "area": "API",
+    "task": "REST schema",
+    "status": "PLANNED"
+  },
+  {
+    "id": 53,
+    "area": "API",
+    "task": "GraphQL",
+    "status": "PLANNED"
+  },
+  {
+    "id": 54,
+    "area": "API",
+    "task": "WebSocket",
+    "status": "PLANNED"
+  },
+  {
+    "id": 55,
+    "area": "API",
+    "task": "RPC",
+    "status": "PLANNED"
+  },
+  {
+    "id": 56,
+    "area": "Database",
+    "task": "Memory store",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 57,
+    "area": "Database",
+    "task": "SQLite",
+    "status": "PLANNED"
+  },
+  {
+    "id": 58,
+    "area": "Database",
+    "task": "PostgreSQL",
+    "status": "PLANNED"
+  },
+  {
+    "id": 59,
+    "area": "Database",
+    "task": "MongoDB",
+    "status": "PLANNED"
+  },
+  {
+    "id": 60,
+    "area": "Database",
+    "task": "Redis",
+    "status": "PLANNED"
+  },
+  {
+    "id": 61,
+    "area": "Automation",
+    "task": "Sequential tasks",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 62,
+    "area": "Automation",
+    "task": "Cancellation",
+    "status": "PLANNED"
+  },
+  {
+    "id": 63,
+    "area": "Automation",
+    "task": "Scheduler",
+    "status": "PLANNED"
+  },
+  {
+    "id": 64,
+    "area": "Automation",
+    "task": "Persistence",
+    "status": "PLANNED"
+  },
+  {
+    "id": 65,
+    "area": "Automation",
+    "task": "Recovery",
+    "status": "PLANNED"
+  },
+  {
+    "id": 66,
+    "area": "SDK",
+    "task": "Plugin registry",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 67,
+    "area": "SDK",
+    "task": "Permission gate",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 68,
+    "area": "SDK",
+    "task": "Versioned manifest",
+    "status": "PLANNED"
+  },
+  {
+    "id": 69,
+    "area": "SDK",
+    "task": "Isolation",
+    "status": "PLANNED"
+  },
+  {
+    "id": 70,
+    "area": "SDK",
+    "task": "Publishing",
+    "status": "PLANNED"
+  },
+  {
+    "id": 71,
+    "area": "CLI",
+    "task": "Runtime command",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 72,
+    "area": "CLI",
+    "task": "Offline echo",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 73,
+    "area": "CLI",
+    "task": "Scaffold",
+    "status": "PLANNED"
+  },
+  {
+    "id": 74,
+    "area": "CLI",
+    "task": "Package management",
+    "status": "PLANNED"
+  },
+  {
+    "id": 75,
+    "area": "CLI",
+    "task": "Cross-platform tests",
+    "status": "PLANNED"
+  },
+  {
+    "id": 76,
+    "area": "Security",
+    "task": "Payload and permission checks",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 77,
+    "area": "Security",
+    "task": "Loopback and CSP",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 78,
+    "area": "Security",
+    "task": "Threat model",
+    "status": "PLANNED"
+  },
+  {
+    "id": 79,
+    "area": "Security",
+    "task": "Dependency audit",
+    "status": "PLANNED"
+  },
+  {
+    "id": 80,
+    "area": "Security",
+    "task": "Fuzz and isolation",
+    "status": "PLANNED"
+  },
+  {
+    "id": 81,
+    "area": "Performance",
+    "task": "Microbenchmark",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 82,
+    "area": "Performance",
+    "task": "Baseline",
+    "status": "PLANNED"
+  },
+  {
+    "id": 83,
+    "area": "Performance",
+    "task": "Workers",
+    "status": "PLANNED"
+  },
+  {
+    "id": 84,
+    "area": "Performance",
+    "task": "Profiling",
+    "status": "PLANNED"
+  },
+  {
+    "id": 85,
+    "area": "Performance",
+    "task": "Regression thresholds",
+    "status": "PLANNED"
+  },
+  {
+    "id": 86,
+    "area": "Testing",
+    "task": "Unit tests",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 87,
+    "area": "Testing",
+    "task": "Syntax and roadmap checks",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 88,
+    "area": "Testing",
+    "task": "HTTP integration",
+    "status": "PLANNED"
+  },
+  {
+    "id": 89,
+    "area": "Testing",
+    "task": "Browser E2E",
+    "status": "PLANNED"
+  },
+  {
+    "id": 90,
+    "area": "Testing",
+    "task": "Coverage",
+    "status": "PLANNED"
+  },
+  {
+    "id": 91,
+    "area": "DevOps",
+    "task": "PR workflow",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 92,
+    "area": "DevOps",
+    "task": "Node matrix",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 93,
+    "area": "DevOps",
+    "task": "Deno Bun matrix",
+    "status": "PLANNED"
+  },
+  {
+    "id": 94,
+    "area": "DevOps",
+    "task": "SBOM and assets",
+    "status": "PLANNED"
+  },
+  {
+    "id": 95,
+    "area": "DevOps",
+    "task": "Signed release",
+    "status": "PLANNED"
+  },
+  {
+    "id": 96,
+    "area": "Masterclass",
+    "task": "Bilingual quickstart",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 97,
+    "area": "Masterclass",
+    "task": "SVG README",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 98,
+    "area": "Masterclass",
+    "task": "Agent profiles",
+    "status": "SOURCE_PRESENT_UNVERIFIED"
+  },
+  {
+    "id": 99,
+    "area": "Masterclass",
+    "task": "Full curriculum",
+    "status": "PLANNED"
+  },
+  {
+    "id": 100,
+    "area": "Masterclass",
+    "task": "Capstones",
+    "status": "PLANNED"
+  }
+]
