@@ -11,3 +11,11 @@
 Node.js ab 22: `npm run check`, `npm test`, `npm start`. Studio: http://127.0.0.1:3000. Keine API-Schlüssel erforderlich.
 
 [Masterclass](masterclass/de/) · [Sicherheit](SECURITY.md) · [Architektur](docs/architecture.md)
+
+## Runtime- und Sicherheitslabor
+
+[![Runtime](assets/icons/runtime.svg)](.github/workflows/ci.yml) [![Nachweise](assets/icons/evidence.svg)](docs/acceptance.md) [![Sicherheit](assets/icons/security.svg)](docs/threat-model.md)
+
+Deno/Bun HTTP-Smoke-Tests, lokaler MCP-stdio-Subset (2025-11-25), Discord-Signaturprüfung, Budgetreservierung, SQLite, abbrechbare Workflows und SDK-Manifeste. Keine Live-Provider oder vollständige MCP-Konformität. Node 22 mit aktuellem Patch oder 24 für node:sqlite.
+
+[Plattformplanung](docs/platforms.md) · [Abnahmen](docs/acceptance.md) · [Bedrohungsmodell](docs/threat-model.md).

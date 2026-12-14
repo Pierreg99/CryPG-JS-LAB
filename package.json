@@ -1,7 +1,7 @@
 {
   "name": "crypg-js-lab",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "engines": {
     "node": ">=22"
@@ -11,6 +11,8 @@
     "check": "node scripts/check.mjs",
     "start": "node apps/server.js",
     "cli": "node apps/cli.js",
-    "benchmark": "node examples/benchmark.js"
+    "benchmark": "node examples/benchmark.js",
+    "mcp": "node apps/mcp-stdio.js",
+    "test:http": "node scripts/http-smoke.mjs node apps/server.js node"
   }
 }

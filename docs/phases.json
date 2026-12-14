@@ -3,25 +3,29 @@
     "id": 1,
     "area": "Core",
     "task": "Registry and validation",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "core"
   },
   {
     "id": 2,
     "area": "Core",
     "task": "ESM exports",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "core (ESM import)"
   },
   {
     "id": 3,
     "area": "Core",
     "task": "Async task budget",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "series"
   },
   {
     "id": 4,
     "area": "Core",
     "task": "CommonJS bridge",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "CommonJS bridge"
   },
   {
     "id": 5,
@@ -33,43 +37,50 @@
     "id": 6,
     "area": "Runtime",
     "task": "Detection",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "runtime (simulated non-Node)"
   },
   {
     "id": 7,
     "area": "Runtime",
     "task": "Node HTTP entry",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "syntax only; HTTP not run"
   },
   {
     "id": 8,
     "area": "Runtime",
     "task": "Deno HTTP entry",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "syntax only; real Deno not run"
   },
   {
     "id": 9,
     "area": "Runtime",
     "task": "Bun HTTP entry",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "syntax only; real Bun not run"
   },
   {
     "id": 10,
     "area": "Runtime",
     "task": "Real runtime matrix",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "portable runtime + HTTP smoke"
   },
   {
     "id": 11,
     "area": "Frontend",
     "task": "Responsive studio",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "source only; browser not run"
   },
   {
     "id": 12,
     "area": "Frontend",
     "task": "JSON formatter",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "source only; browser not run"
   },
   {
     "id": 13,
@@ -93,13 +104,15 @@
     "id": 16,
     "area": "Backend",
     "task": "Local HTTP server",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "syntax only; HTTP not run"
   },
   {
     "id": 17,
     "area": "Backend",
     "task": "Static allowlist",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "source only; HTTP not run"
   },
   {
     "id": 18,
@@ -123,13 +136,15 @@
     "id": 21,
     "area": "Bots",
     "task": "Discord pure handler",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "discord"
   },
   {
     "id": 22,
     "area": "Bots",
     "task": "Signature verification",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Ed25519 tamper and age test; replay cache still absent"
   },
   {
     "id": 23,
@@ -153,25 +168,29 @@
     "id": 26,
     "area": "AI and MCP",
     "task": "Offline agent",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "agent"
   },
   {
     "id": 27,
     "area": "AI and MCP",
     "task": "Local JSON-RPC tools",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "dispatcher (not MCP transport)"
   },
   {
     "id": 28,
     "area": "AI and MCP",
     "task": "MCP transport and lifecycle",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "legacy 2025-11-25 stdio handshake and subprocess; full/latest MCP and SDK interop open"
   },
   {
     "id": 29,
     "area": "AI and MCP",
     "task": "Provider approval and costs",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "local authorization and reservation only; provider billing reconciliation open"
   },
   {
     "id": 30,
@@ -183,13 +202,15 @@
     "id": 31,
     "area": "Games",
     "task": "Movement simulation",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "game"
   },
   {
     "id": 32,
     "area": "Games",
     "task": "Game loop and input",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "game loop simulated frame test"
   },
   {
     "id": 33,
@@ -243,7 +264,8 @@
     "id": 41,
     "area": "Mobile",
     "task": "Responsive baseline",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "CSS source only; device not run"
   },
   {
     "id": 42,
@@ -273,7 +295,8 @@
     "id": 46,
     "area": "Graphics",
     "task": "Injected Three.js adapter",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "graphics adapter contract, mock namespace"
   },
   {
     "id": 47,
@@ -303,7 +326,8 @@
     "id": 51,
     "area": "API",
     "task": "Health and errors",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "api"
   },
   {
     "id": 52,
@@ -333,13 +357,15 @@
     "id": 56,
     "area": "Database",
     "task": "Memory store",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "store"
   },
   {
     "id": 57,
     "area": "Database",
     "task": "SQLite",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "real node:sqlite in-memory prepared statements"
   },
   {
     "id": 58,
@@ -363,19 +389,22 @@
     "id": 61,
     "area": "Automation",
     "task": "Sequential tasks",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "workflow"
   },
   {
     "id": 62,
     "area": "Automation",
     "task": "Cancellation",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "workflow cancellation between tasks"
   },
   {
     "id": 63,
     "area": "Automation",
     "task": "Scheduler",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "due job selection only; autonomous scheduler open"
   },
   {
     "id": 64,
@@ -393,19 +422,22 @@
     "id": 66,
     "area": "SDK",
     "task": "Plugin registry",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "sdk"
   },
   {
     "id": 67,
     "area": "SDK",
     "task": "Permission gate",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "sdk"
   },
   {
     "id": 68,
     "area": "SDK",
     "task": "Versioned manifest",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "manifest validator"
   },
   {
     "id": 69,
@@ -423,13 +455,15 @@
     "id": 71,
     "area": "CLI",
     "task": "Runtime command",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "CLI runtime workflow step"
   },
   {
     "id": 72,
     "area": "CLI",
     "task": "Offline echo",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "source only; CLI echo not run"
   },
   {
     "id": 73,
@@ -453,19 +487,22 @@
     "id": 76,
     "area": "Security",
     "task": "Payload and permission checks",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "security"
   },
   {
     "id": 77,
     "area": "Security",
     "task": "Loopback and CSP",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "source only; HTTP not run"
   },
   {
     "id": 78,
     "area": "Security",
     "task": "Threat model",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "documented threat review"
   },
   {
     "id": 79,
@@ -483,7 +520,8 @@
     "id": 81,
     "area": "Performance",
     "task": "Microbenchmark",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "benchmark workflow step"
   },
   {
     "id": 82,
@@ -513,19 +551,22 @@
     "id": 86,
     "area": "Testing",
     "task": "Unit tests",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "13 Node unit tests"
   },
   {
     "id": 87,
     "area": "Testing",
     "task": "Syntax and roadmap checks",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "syntax and roadmap checks"
   },
   {
     "id": 88,
     "area": "Testing",
     "task": "HTTP integration",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "loopback HTTP smoke"
   },
   {
     "id": 89,
@@ -543,19 +584,22 @@
     "id": 91,
     "area": "DevOps",
     "task": "PR workflow",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "PR workflow succeeded"
   },
   {
     "id": 92,
     "area": "DevOps",
     "task": "Node matrix",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "Node 22 and 24 succeeded"
   },
   {
     "id": 93,
     "area": "DevOps",
     "task": "Deno Bun matrix",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Deno/Bun compatibility workflow"
   },
   {
     "id": 94,
@@ -573,19 +617,22 @@
     "id": 96,
     "area": "Masterclass",
     "task": "Bilingual quickstart",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "source only; docs inspected"
   },
   {
     "id": 97,
     "area": "Masterclass",
     "task": "SVG README",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "source only; graphics rendering not run"
   },
   {
     "id": 98,
     "area": "Masterclass",
     "task": "Agent profiles",
-    "status": "SOURCE_PRESENT_UNVERIFIED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "previousEvidence": "source only; role profiles not active"
   },
   {
     "id": 99,
