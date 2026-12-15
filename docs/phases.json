@@ -263,14 +263,16 @@
     "area": "Desktop",
     "task": "Electron",
     "status": "PARTIAL_TESTED",
-    "evidence": "CI 49451536598 native bundle created; start failed due to SUID sandbox helper permissions; correction pending"
+    "evidence": "Linux Electron native renderer and counter executed with sandbox enabled; other OS and release gates open",
+    "baselineRun": 49452071055
   },
   {
     "id": 38,
     "area": "Desktop",
     "task": "Tauri",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Wave 05 sequential reusable CI build gate; actual build result pending"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Linux x86-64 ELF debug executable built and hashed; GUI execution and other platforms open",
+    "baselineRun": 49452071055
   },
   {
     "id": 39,
@@ -282,8 +284,9 @@
     "id": 40,
     "area": "Desktop",
     "task": "Native tests",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Electron renderer smoke plus native Tauri executable/APK structural acceptance gates; actual results pending"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Electron native smoke plus Tauri executable and two Android APK structural checks passed; device/GUI coverage incomplete",
+    "baselineRun": 49452071055
   },
   {
     "id": 41,
@@ -298,15 +301,17 @@
     "id": 42,
     "area": "Mobile",
     "task": "Capacitor",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Wave 05 sequential reusable CI build gate; actual build result pending"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Capacitor Android debug APK built; manifest/DEX/archive verified; device execution open",
+    "baselineRun": 49452071055
   },
   {
     "id": 43,
     "area": "Mobile",
     "task": "React Native",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Wave 05 sequential reusable CI build gate; actual build result pending"
+    "status": "PARTIAL_TESTED",
+    "evidence": "React Native Android debug APK built; manifest/DEX/archive verified; device execution open",
+    "baselineRun": 49452071055
   },
   {
     "id": 44,
@@ -593,7 +598,9 @@
     "area": "Testing",
     "task": "Unit tests",
     "status": "BASELINE_TESTED",
-    "previousEvidence": "13 Node unit tests"
+    "previousEvidence": "13 Node unit tests",
+    "evidence": "Node 22: 30 tests passed, zero failures",
+    "baselineRun": 49452071055
   },
   {
     "id": 87,
@@ -650,8 +657,9 @@
     "id": 94,
     "area": "DevOps",
     "task": "SBOM and assets",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Linux Electron bundle built on run 49451536598; native runtime, SBOM and release signing open"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Native binaries/APK build evidence and hashes logged; SBOM, artifact distribution and signing open",
+    "baselineRun": 49452071055
   },
   {
     "id": 95,

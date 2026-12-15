@@ -1,6 +1,6 @@
 # JS-OM — 100 phases / 100 Phasen
 
-Statuses are scoped evidence, not release acceptance. See [Wave 05](docs/wave-05.md).
+Statuses are scoped evidence, not release acceptance. See [Wave 05](docs/wave-05.md) and [Wave 06](docs/wave-06.md), CI 49452071055: seven successful jobs. Native build evidence is partial, not device or release acceptance.
 
 | ID | Area | Task | Status |
 |---:|---|---|---|
@@ -41,12 +41,12 @@ Statuses are scoped evidence, not release acceptance. See [Wave 05](docs/wave-05
 | 35 | Games | Game acceptance | PLANNED |
 | 36 | Desktop | Desktop design | SOURCE_PRESENT_UNVERIFIED |
 | 37 | Desktop | Electron | PARTIAL_TESTED |
-| 38 | Desktop | Tauri | SOURCE_PRESENT_UNVERIFIED |
+| 38 | Desktop | Tauri | PARTIAL_TESTED |
 | 39 | Desktop | Installers | PLANNED |
-| 40 | Desktop | Native tests | SOURCE_PRESENT_UNVERIFIED |
+| 40 | Desktop | Native tests | PARTIAL_TESTED |
 | 41 | Mobile | Responsive baseline | PARTIAL_TESTED |
-| 42 | Mobile | Capacitor | SOURCE_PRESENT_UNVERIFIED |
-| 43 | Mobile | React Native | SOURCE_PRESENT_UNVERIFIED |
+| 42 | Mobile | Capacitor | PARTIAL_TESTED |
+| 43 | Mobile | React Native | PARTIAL_TESTED |
 | 44 | Mobile | Expo | PLANNED |
 | 45 | Mobile | Device tests | PLANNED |
 | 46 | Graphics | Injected Three.js adapter | BASELINE_TESTED |
@@ -97,7 +97,7 @@ Statuses are scoped evidence, not release acceptance. See [Wave 05](docs/wave-05
 | 91 | DevOps | PR workflow | BASELINE_TESTED |
 | 92 | DevOps | Node matrix | BASELINE_TESTED |
 | 93 | DevOps | Deno Bun matrix | BASELINE_TESTED |
-| 94 | DevOps | SBOM and assets | SOURCE_PRESENT_UNVERIFIED |
+| 94 | DevOps | SBOM and assets | PARTIAL_TESTED |
 | 95 | DevOps | Signed release | PLANNED |
 | 96 | Masterclass | Bilingual quickstart | SOURCE_PRESENT_UNVERIFIED |
 | 97 | Masterclass | SVG README | SOURCE_PRESENT_UNVERIFIED |
