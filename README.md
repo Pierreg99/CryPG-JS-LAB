@@ -5,7 +5,7 @@
 # CryPG-JS-LAB
 JavaScript engineering platform · [Deutsch](README.de.md)
 
-**Foundation preview, not production-ready.** Local dependency-free modules, browser studio, CLI, offline agent and trusted plugins. [Roadmap](ROADMAP.md) separates source from acceptance.
+**Runtime & security preview — not production-ready.** Local dependency-free modules, browser studio, CLI, offline agent and trusted plugins. [Roadmap](ROADMAP.md) separates source from acceptance.
 
 ## Quickstart
 Node.js 22+; no npm dependencies or API key required.
@@ -19,7 +19,7 @@ npm run cli -- runtime
 npm run benchmark
 ```
 
-Deno: `deno run --allow-net=127.0.0.1:3000 apps/deno.js`. Bun: `bun apps/bun.js`. API-only entry points; real compatibility tests pending.
+Deno: `deno run --allow-net=127.0.0.1:3000 apps/deno.js`. Bun: `bun apps/bun.js`. API-only entry points; runtime smoke checks are configured in CI.
 
 | Foundation | Pending |
 |---|---|
@@ -32,3 +32,13 @@ Deno: `deno run --allow-net=127.0.0.1:3000 apps/deno.js`. Bun: `bun apps/bun.js`
 [Architecture](docs/architecture.md) · [Security](SECURITY.md) · [Actions](https://github.com/Pierreg99/CryPG-JS-LAB/actions)
 
 No automatic merge or production deployment.
+
+## Runtime & security lab
+
+[![Runtime matrix](assets/icons/runtime.svg)](.github/workflows/ci.yml) [![Evidence](assets/icons/evidence.svg)](docs/acceptance.md) [![Security](assets/icons/security.svg)](docs/threat-model.md)
+
+- `node apps/mcp-stdio.js`: local MCP 2025-11-25 legacy stdio echo subset; not full/current conformance.
+- Discord raw-body Ed25519 verification, budget reservations, SQLite, cancellable task runner and SDK manifest validation.
+- [Platform plan](docs/platforms.md) · [Acceptance ledger](docs/acceptance.md) · [Threat model](docs/threat-model.md).
+
+Node 22 latest patch or 24 recommended for node:sqlite. No paid API configured.

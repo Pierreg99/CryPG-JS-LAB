@@ -23,5 +23,27 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: npm run check
       - run: npm test
+      - run: node scripts/runtime-contract.mjs
+      - run: node scripts/http-smoke.mjs node apps/server.js node
       - run: npm run cli -- runtime
+      - run: npm run cli -- echo hello
       - run: npm run benchmark
+  portable:
+    needs: node
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - run: deno run scripts/runtime-contract.mjs
+      - run: node scripts/http-smoke.mjs deno apps/deno.js deno run --allow-net=127.0.0.1:3000
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - run: bun scripts/runtime-contract.mjs
+      - run: node scripts/http-smoke.mjs bun apps/bun.js bun
