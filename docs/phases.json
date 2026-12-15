@@ -371,7 +371,8 @@
     "id": 52,
     "area": "API",
     "task": "REST schema",
-    "status": "PLANNED"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Local Node 22.16.0: OpenAPI schema response and HTTP method restrictions; server integration and schema conformance pending"
   },
   {
     "id": 53,
@@ -389,7 +390,8 @@
     "id": 55,
     "area": "API",
     "task": "RPC",
-    "status": "PLANNED"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Local Node 22.16.0: fixed echo/sum JSON-RPC subset, errors, byte limit and UTF-8 tests; transport integration and full protocol pending"
   },
   {
     "id": 56,
@@ -444,22 +446,24 @@
     "area": "Automation",
     "task": "Scheduler",
     "status": "PARTIAL_TESTED",
-    "evidence": "Local Node 22.16.0: bounded due-job ordering and cancellation; autonomous timer not implemented",
-    "baselineRun": 49403255987
+    "evidence": "Local Node 22.16.0: bounded due-job ordering and cancellation; autonomous timer not implemented; CI Node 22 and 24 passed (run 49455812485)",
+    "baselineRun": 49455812485
   },
   {
     "id": 64,
     "area": "Automation",
     "task": "Persistence",
     "status": "PARTIAL_TESTED",
-    "evidence": "Local Node 22.16.0: SQLite file persistence across reopen; distributed storage open"
+    "evidence": "Local Node 22.16.0: SQLite file persistence across reopen; distributed storage open; CI Node 22 and 24 passed (run 49455812485)",
+    "baselineRun": 49455812485
   },
   {
     "id": 65,
     "area": "Automation",
     "task": "Recovery",
     "status": "PARTIAL_TESTED",
-    "evidence": "Local Node 22.16.0: simulated interrupted claim quarantined and explicitly resolved; crash injection and multi-worker recovery open"
+    "evidence": "Local Node 22.16.0: simulated interrupted claim quarantined and explicitly resolved; crash injection and multi-worker recovery open; CI Node 22 and 24 passed (run 49455812485)",
+    "baselineRun": 49455812485
   },
   {
     "id": 66,
@@ -601,8 +605,8 @@
     "task": "Unit tests",
     "status": "BASELINE_TESTED",
     "previousEvidence": "13 Node unit tests",
-    "evidence": "Node 22: 30 tests passed, zero failures",
-    "baselineRun": 49452071055
+    "evidence": "Node 22: 34 tests passed, zero failures",
+    "baselineRun": 49455812485
   },
   {
     "id": 87,

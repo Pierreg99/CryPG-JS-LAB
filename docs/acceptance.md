@@ -212,3 +212,9 @@ Hashes and archive checks are log evidence, not independent downloads or signatu
 - Next bounded gates: Tauri GUI smoke, Android emulator install/launch and interaction, then SBOM and release provenance. No release authorization.
 
 See [Wave 06](wave-06.md).
+
+## Wave 07 CI reconciliation / Wave 08 local evidence
+
+[Run 49455812485](https://github.com/Pierreg99/JS-OM/actions/runs/49455812485), commit cb0bd78f43098ecfe9239f8c2d744e346f94b86c: Node 22 job 152240411869 logs show 34 tests passed, zero failed, including four scheduler tests. Node 24 job 152240412397 logs show all four scheduler tests passed and job success. Portable job 152240726113 Deno/Bun runtime and HTTP passed. Studio job 152240883957 MCP SDK roundtrip, software WebGL and sandboxed Electron passed. Three native jobs skipped. Phases 63–65 remain partial.
+
+Wave 08 adds scoped local evidence for 52/55: four new Request/Response tests on Node v22.16.0, zero failed. No actual network transport, complete JSON-RPC conformance, GraphQL, WebSocket, or production API release claimed. Combined 38-test CI pending. See [Wave 08](wave-08.md).

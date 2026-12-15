@@ -55,10 +55,10 @@ Statuses are scoped evidence, not release acceptance. See [Wave 05](docs/wave-05
 | 49 | Graphics | WebGPU fallback | PLANNED |
 | 50 | Graphics | WebXR | PLANNED |
 | 51 | API | Health and errors | BASELINE_TESTED |
-| 52 | API | REST schema | PLANNED |
+| 52 | API | REST schema | PARTIAL_TESTED |
 | 53 | API | GraphQL | PLANNED |
 | 54 | API | WebSocket | PLANNED |
-| 55 | API | RPC | PLANNED |
+| 55 | API | RPC | PARTIAL_TESTED |
 | 56 | Database | Memory store | BASELINE_TESTED |
 | 57 | Database | SQLite | BASELINE_TESTED |
 | 58 | Database | PostgreSQL | PLANNED |
