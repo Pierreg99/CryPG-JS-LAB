@@ -56,3 +56,60 @@ Baseline commit `f63dd03522f4693d2f0e120fed12b566b3b30d60`: [CI run 49402540356]
 - 93: Deno/Bun compatibility workflow. Await new CI or review.
 
 No native build, live paid provider, public bot, real GPU or full MCP conformance is claimed.
+
+
+## Wave 02 individual reconciliation / Einzelabnahme
+
+[Run 49403255987](https://github.com/Pierreg99/JS-OM/actions/runs/49403255987), commit e1ee9549b15291b379f43a0aad5ac1973ea498ac. Each of the 47 existing phases classified below. Source alone is not acceptance.
+
+| Phase | Criterion | Evidence status |
+|---:|---|---|
+| 1 | Registry and validation | prior scoped CI evidence |
+| 2 | ESM exports | prior scoped CI evidence |
+| 3 | Async task budget | prior scoped CI evidence |
+| 4 | CommonJS bridge | scoped CI evidence |
+| 6 | Detection | prior scoped CI evidence |
+| 7 | Node HTTP entry | scoped CI evidence |
+| 8 | Deno HTTP entry | scoped CI evidence |
+| 9 | Bun HTTP entry | scoped CI evidence |
+| 10 | Real runtime matrix | scoped CI evidence |
+| 11 | Responsive studio | source inspected; no complete runtime acceptance |
+| 12 | JSON formatter | source inspected; no complete runtime acceptance |
+| 16 | Local HTTP server | scoped CI evidence |
+| 17 | Static allowlist | scoped CI evidence |
+| 21 | Discord pure handler | prior scoped CI evidence |
+| 22 | Signature verification | partial test; wider gate open |
+| 26 | Offline agent | prior scoped CI evidence |
+| 27 | Local JSON-RPC tools | prior scoped CI evidence |
+| 28 | MCP transport and lifecycle | partial test; wider gate open |
+| 29 | Provider approval and costs | partial test; wider gate open |
+| 31 | Movement simulation | prior scoped CI evidence |
+| 32 | Game loop and input | scoped CI evidence |
+| 41 | Responsive baseline | source inspected; no complete runtime acceptance |
+| 46 | Injected Three.js adapter | prior scoped CI evidence |
+| 51 | Health and errors | prior scoped CI evidence |
+| 56 | Memory store | prior scoped CI evidence |
+| 57 | SQLite | scoped CI evidence |
+| 61 | Sequential tasks | prior scoped CI evidence |
+| 62 | Cancellation | scoped CI evidence |
+| 63 | Scheduler | partial test; wider gate open |
+| 66 | Plugin registry | prior scoped CI evidence |
+| 67 | Permission gate | prior scoped CI evidence |
+| 68 | Versioned manifest | scoped CI evidence |
+| 71 | Runtime command | prior scoped CI evidence |
+| 72 | Offline echo | scoped CI evidence |
+| 76 | Payload and permission checks | prior scoped CI evidence |
+| 77 | Loopback and CSP | scoped CI evidence |
+| 78 | Threat model | source inspected; no complete runtime acceptance |
+| 81 | Microbenchmark | prior scoped CI evidence |
+| 86 | Unit tests | prior scoped CI evidence |
+| 87 | Syntax and roadmap checks | prior scoped CI evidence |
+| 88 | HTTP integration | scoped CI evidence |
+| 91 | PR workflow | prior scoped CI evidence |
+| 92 | Node matrix | prior scoped CI evidence |
+| 93 | Deno Bun matrix | scoped CI evidence |
+| 96 | Bilingual quickstart | source inspected; no complete runtime acceptance |
+| 97 | SVG README | source inspected; no complete runtime acceptance |
+| 98 | Agent profiles | source inspected; no complete runtime acceptance |
+
+Wave 03 candidates await new commit CI. See [wave details](wave-03.md).

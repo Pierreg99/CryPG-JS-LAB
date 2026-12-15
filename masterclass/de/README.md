@@ -26,3 +26,13 @@ Bewegung testen, echten Renderer und Geräte-Abnahme entwerfen.
 Nachweismatrix prüfen und reale von simulierten Tests unterscheiden.
 
 Weitere Framework-, native und GPU-Lektionen bleiben offen.
+
+
+## Wave 03 – Framework- und Sicherheitsübungen
+1. Studio bauen; jeden der vier Counter testen und Komponenten-Lifecycle vergleichen.
+2. Monaco-JSON validieren; Syntaxfehler ausprobieren, keine Codeausführung.
+3. Three.js-Szene drehen, Wechsel zurück zu React und Canvas-Freigabe prüfen.
+4. MCP 2026-07-28 mit offizieller SDK-v2-Roundtrip-Prüfung testen; Legacy abgrenzen.
+5. Replay-Guard mit doppelter Signatur testen; Cache-Grenze und Mehrinstanzrisiko erläutern.
+6. Desktop/Mobile-Abnahmeplan schreiben; keine ungetestete Plattform als fertig markieren.
+

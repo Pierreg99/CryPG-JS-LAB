@@ -1,0 +1,36 @@
+{
+  "name": "js-om-studio-lab",
+  "private": true,
+  "type": "module",
+  "version": "0.3.0",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite --host 127.0.0.1",
+    "preview": "vite preview --host 127.0.0.1",
+    "smoke": "node smoke.mjs",
+    "mcp": "node mcp-server.mjs",
+    "mcp:smoke": "node mcp-smoke.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vue": "3.5.24",
+    "svelte": "5.43.0",
+    "@angular/core": "20.3.36",
+    "@angular/common": "20.3.36",
+    "@angular/compiler": "20.3.36",
+    "@angular/platform-browser": "20.3.36",
+    "rxjs": "7.8.2",
+    "tslib": "2.8.1",
+    "zone.js": "0.15.1",
+    "monaco-editor": "0.55.1",
+    "three": "0.180.0",
+    "@modelcontextprotocol/server": "2.5.0",
+    "@modelcontextprotocol/client": "2.5.0",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "vite": "8.4.3",
+    "playwright-core": "1.56.1"
+  }
+}

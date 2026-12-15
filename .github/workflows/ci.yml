@@ -47,3 +47,20 @@ jobs:
           bun-version: latest
       - run: bun scripts/runtime-contract.mjs
       - run: node scripts/http-smoke.mjs bun apps/bun.js bun
+  studio:
+    needs: portable
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: labs/studio
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm run build
+      - run: npm run mcp:smoke
+      - run: npm run smoke
+

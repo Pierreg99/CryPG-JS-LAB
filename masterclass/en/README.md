@@ -26,3 +26,13 @@ Test movement, then design a real renderer and device acceptance checklist.
 Inspect the evidence ledger and classify real versus simulated checks.
 
 Further framework, native and GPU lessons remain open.
+
+
+## Wave 03 – framework and security exercises
+1. Build the studio and compare lifecycle behavior in four counters.
+2. Validate Monaco JSON, try invalid input; never execute arbitrary code.
+3. Render the Three.js scene and verify disposal when switching back to React.
+4. Run the official SDK v2 roundtrip pinned to MCP 2026-07-28; compare legacy.
+5. Test duplicate signatures and explain bounded cache and multi-instance risks.
+6. Write desktop/mobile acceptance criteria; never mark an untested platform complete.
+

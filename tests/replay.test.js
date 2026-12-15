@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {generateKeyPairSync,sign} from 'node:crypto';import {createDiscordGuard} from '../packages/discord-replay.js';
+const {publicKey,privateKey}=generateKeyPairSync('ed25519'),key=publicKey.export({format:'der',type:'spki'}).subarray(-32).toString('hex'),now=1700000000000;
+function request(body='{}',time=now){const timestamp=String(time/1000);body=Buffer.from(body);return {publicKey:key,timestamp,body,now:time,signature:sign(null,Buffer.concat([Buffer.from(timestamp),body]),privateKey).toString('hex')};}
+test('Replay blocked including hex normalization',()=>{const g=createDiscordGuard(),r=request();assert.equal(g(r),true);assert.equal(g({...r,signature:r.signature.toUpperCase()}),false);});
+test('Replay cache fails closed at capacity and rejects tampering',()=>{const g=createDiscordGuard({capacity:1}),r=request();assert.equal(g({...r,body:Buffer.from('bad')}),false);assert.equal(g(r),true);assert.equal(g(request('other')),false);assert.equal(g(request('new',now+301000)),true);});
+test('Future timestamp replay protected through full validity period',()=>{const g=createDiscordGuard(),r=request('{}',now+1000);assert.equal(g({...r,now}),true);assert.equal(g({...r,now:now+300500}),false);assert.equal(g({...r,now:now+301001}),false);});

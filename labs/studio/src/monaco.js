@@ -1,0 +1,5 @@
+import * as monaco from 'monaco-editor/esm/vs/editor/editor.api.js';
+import 'monaco-editor/esm/vs/language/json/monaco.contribution.js';
+import EditorWorker from 'monaco-editor/esm/vs/editor/editor.worker.js?worker';import JsonWorker from 'monaco-editor/esm/vs/language/json/json.worker.js?worker';
+globalThis.MonacoEnvironment={getWorker(_,label){return label==='json'?new JsonWorker():new EditorWorker();}};
+export function mount(el){const target=document.createElement('div');target.className='editor';el.append(target);const model=monaco.editor.createModel('{"project":"JS-OM"}','json');const editor=monaco.editor.create(target,{model,automaticLayout:true,theme:'vs-dark',ariaLabel:'JSON source editor'});const b=document.createElement('button');b.textContent='Validate JSON';const out=document.createElement('output');out.setAttribute('aria-live','polite');b.onclick=()=>{try{const value=model.getValue();if(value.length>16384)throw Error('Input too large');out.textContent=JSON.stringify(JSON.parse(value),null,2);}catch(e){out.textContent=e.message;}};el.append(b,out);return ()=>{editor.dispose();model.dispose();};}

@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';import {chromium} from 'playwright-core';import {spawn} from 'node:child_process';
+const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','preview','--host','127.0.0.1','--port','4173','--strictPort'],{stdio:'inherit'});let browser;
+try{let ready=false;for(let i=0;i<60;i++){try{if((await fetch('http://127.0.0.1:4173/')).ok){ready=true;break;}}catch{}await new Promise(r=>setTimeout(r,200));}assert.ok(ready);
+browser=await chromium.launch({executablePath:process.env.CHROME_BIN||'/usr/bin/google-chrome',headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const page=await browser.newPage({viewport:{width:390,height:844}});page.setDefaultTimeout(15000);await page.goto('http://127.0.0.1:4173/');
+for(const [id,label] of [['react','React'],['vue','Vue'],['svelte','Svelte'],['angular','Angular']]){await page.locator('[data-lab="'+id+'"]').click();await page.getByText('Ready: '+id,{exact:true}).waitFor();await page.getByRole('button',{name:label+' count: 0'}).click();await page.getByRole('button',{name:label+' count: 1'}).waitFor();console.log(label+' browser counter passed');}
+await page.locator('[data-lab="monaco"]').click();await page.getByText('Ready: monaco',{exact:true}).waitFor();await page.locator('.monaco-editor').waitFor();await page.getByRole('button',{name:'Validate JSON'}).click();await page.locator('output').getByText(/JS-OM/).waitFor();console.log('Monaco JSON editor browser check passed');
+await page.locator('[data-lab="three"]').click();await page.getByText('Ready: three',{exact:true}).waitFor();await page.waitForFunction(()=>Number(document.querySelector('canvas')?.dataset.frames)>2);console.log('Three.js WebGL browser frames passed (software renderer, not hardware GPU)');
+await page.locator('[data-lab="react"]').click();await page.getByText('Ready: react',{exact:true}).waitFor();assert.equal(await page.locator('canvas').count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));console.log('Responsive 390px and scene disposal passed');
+}finally{await browser?.close();server.kill();}
