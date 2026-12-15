@@ -444,20 +444,22 @@
     "area": "Automation",
     "task": "Scheduler",
     "status": "PARTIAL_TESTED",
-    "evidence": "due job selection only; autonomous scheduler open",
+    "evidence": "Local Node 22.16.0: bounded due-job ordering and cancellation; autonomous timer not implemented",
     "baselineRun": 49403255987
   },
   {
     "id": 64,
     "area": "Automation",
     "task": "Persistence",
-    "status": "PLANNED"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Local Node 22.16.0: SQLite file persistence across reopen; distributed storage open"
   },
   {
     "id": 65,
     "area": "Automation",
     "task": "Recovery",
-    "status": "PLANNED"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Local Node 22.16.0: simulated interrupted claim quarantined and explicitly resolved; crash injection and multi-worker recovery open"
   },
   {
     "id": 66,

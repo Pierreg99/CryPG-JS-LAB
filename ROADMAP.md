@@ -67,8 +67,8 @@ Statuses are scoped evidence, not release acceptance. See [Wave 05](docs/wave-05
 | 61 | Automation | Sequential tasks | BASELINE_TESTED |
 | 62 | Automation | Cancellation | BASELINE_TESTED |
 | 63 | Automation | Scheduler | PARTIAL_TESTED |
-| 64 | Automation | Persistence | PLANNED |
-| 65 | Automation | Recovery | PLANNED |
+| 64 | Automation | Persistence | PARTIAL_TESTED |
+| 65 | Automation | Recovery | PARTIAL_TESTED |
 | 66 | SDK | Plugin registry | BASELINE_TESTED |
 | 67 | SDK | Permission gate | BASELINE_TESTED |
 | 68 | SDK | Versioned manifest | BASELINE_TESTED |
