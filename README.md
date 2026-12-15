@@ -47,3 +47,9 @@ Node 22 latest patch or 24 recommended for node:sqlite. No paid API configured.
 [![Framework Studio](assets/icons/studiolab.svg)](labs/studio/) · [Evidence](docs/acceptance.md) · [Wave 03](docs/wave-03.md)
 
 Optional isolated lab (Node 24): `cd labs/studio && npm install --ignore-scripts && npm run build && npm run preview`. React, Vue, Svelte, Angular JIT, Monaco JSON and Three.js; browser evidence pending CI. Official MCP v2: `npm run mcp:smoke`. Electron source is unverified; mobile/native builds remain open.
+
+## Wave 04 — Native Lab
+[Desktop](labs/desktop/) · [Mobile](labs/mobile/) · [Evidence](docs/wave-04.md) · [Native CI](.github/workflows/native-opt-in.yml)
+
+Linux Electron bundle and smoke, fixed SDK worker operations and opt-in Tauri/Capacitor/React Native Android gates. Native acceptance requires actual CI evidence; hardware GPU checked separately.
+

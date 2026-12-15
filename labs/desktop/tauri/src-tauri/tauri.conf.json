@@ -1,0 +1,23 @@
+{
+  "productName": "JS-OM",
+  "version": "0.4.0",
+  "identifier": "it.cryopg.jsom",
+  "build": {
+    "frontendDist": "../../../studio/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "JS-OM",
+        "width": 1100,
+        "height": 800
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src 'self' data:; connect-src 'self'"
+    }
+  },
+  "bundle": {
+    "active": false
+  }
+}

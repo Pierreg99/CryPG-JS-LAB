@@ -1,2 +1,2 @@
-# Mobile acceptance plan
-Browser responsiveness is separate from native Android/iOS execution. Capacitor should package the compiled studio; React Native requires a separate renderer (not the browser DOM). Expo, Android/iOS builds and device smoke tests remain open. No native build is claimed.
+# Mobile lab
+Capacitor Android and React Native Android source and opt-in debug build gates. Run one target at a time via Native extended gate. React Native uses a separate renderer and generated official template. Debug APK build does not prove installation, device performance, signing or iOS. Never mark a native phase complete without actual logs.

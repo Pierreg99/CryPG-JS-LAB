@@ -1,2 +1,2 @@
-# Native desktop lab
-Optional Electron entry source only, not a verified native app. Build the studio and use an independently reviewed Electron installation. Angular JIT and workers need separate desktop CSP/asset verification. Tauri shell, installers, Windows/macOS/Linux acceptance and signing remain planned.
+# Desktop lab
+Electron Linux x64: build studio, install pinned Electron with npm ci when lock exists, npm rebuild electron, npm run bundle, launch out/js-om-linux-x64/electron. CI uses Xvfb and checks React counter and absent renderer require. No installer/signature claim. Tauri source uses local assets and no application commands; Angular JIT may be blocked by strict CSP. Native extended gate is opt-in.

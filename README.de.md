@@ -24,3 +24,9 @@ Deno/Bun HTTP-Smoke-Tests, lokaler MCP-stdio-Subset (2025-11-25), Discord-Signat
 [![Framework Studio](assets/icons/studiolab.svg)](labs/studio/) · [Abnahmen](docs/acceptance.md) · [Wave 03](docs/wave-03.md)
 
 Optionales Labor (Node 24): `cd labs/studio && npm install --ignore-scripts && npm run build && npm run preview`. React, Vue, Svelte, Angular JIT, Monaco JSON, Three.js. MCP-v2-Roundtrip: `npm run mcp:smoke`. Browser-Nachweise per CI; Electron nur Quellcode, native Builds offen.
+
+## Wave 04 — Native Lab
+[Desktop](labs/desktop/) · [Mobile](labs/mobile/) · [Nachweise](docs/wave-04.md) · [Native CI](.github/workflows/native-opt-in.yml)
+
+Linux-Electron-Bundle und Smoke-Test, feste SDK-Worker-Operationen sowie Tauri/Capacitor/React-Native-Android-Gates. Native Abnahme nur anhand der CI-Nachweise. Hardware-GPU-Test separat.
+

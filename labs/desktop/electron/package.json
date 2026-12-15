@@ -1,0 +1,12 @@
+{
+  "name": "js-om-electron",
+  "version": "0.4.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "bundle": "node bundle.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.6.1"
+  }
+}

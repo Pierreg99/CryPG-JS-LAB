@@ -1,6 +1,6 @@
 # JS-OM — 100 phases / 100 Phasen
 
-`BASELINE_TESTED` means scoped prior evidence; `PARTIAL_TESTED` means broader criteria remain open; `SOURCE_PRESENT_UNVERIFIED` means source exists; `PLANNED` means open. See [Wave 03](docs/wave-03.md).
+Statuses are scoped evidence, not release acceptance. See [Wave 04](docs/wave-04.md).
 
 | ID | Area | Task | Status |
 |---:|---|---|---|
@@ -14,11 +14,11 @@
 | 8 | Runtime | Deno HTTP entry | BASELINE_TESTED |
 | 9 | Runtime | Bun HTTP entry | BASELINE_TESTED |
 | 10 | Runtime | Real runtime matrix | BASELINE_TESTED |
-| 11 | Frontend | Responsive studio | SOURCE_PRESENT_UNVERIFIED |
-| 12 | Frontend | JSON formatter | SOURCE_PRESENT_UNVERIFIED |
-| 13 | Frontend | React | SOURCE_PRESENT_UNVERIFIED |
-| 14 | Frontend | Vue | SOURCE_PRESENT_UNVERIFIED |
-| 15 | Frontend | Angular Svelte Solid | SOURCE_PRESENT_UNVERIFIED |
+| 11 | Frontend | Responsive studio | BASELINE_TESTED |
+| 12 | Frontend | JSON formatter | BASELINE_TESTED |
+| 13 | Frontend | React | BASELINE_TESTED |
+| 14 | Frontend | Vue | BASELINE_TESTED |
+| 15 | Frontend | Angular Svelte Solid | PARTIAL_TESTED |
 | 16 | Backend | Local HTTP server | BASELINE_TESTED |
 | 17 | Backend | Static allowlist | BASELINE_TESTED |
 | 18 | Backend | Express | PLANNED |
@@ -39,19 +39,19 @@
 | 33 | Games | Phaser | PLANNED |
 | 34 | Games | Babylon Pixi | PLANNED |
 | 35 | Games | Game acceptance | PLANNED |
-| 36 | Desktop | Desktop design | PLANNED |
+| 36 | Desktop | Desktop design | SOURCE_PRESENT_UNVERIFIED |
 | 37 | Desktop | Electron | SOURCE_PRESENT_UNVERIFIED |
-| 38 | Desktop | Tauri | PLANNED |
+| 38 | Desktop | Tauri | SOURCE_PRESENT_UNVERIFIED |
 | 39 | Desktop | Installers | PLANNED |
 | 40 | Desktop | Native tests | PLANNED |
-| 41 | Mobile | Responsive baseline | SOURCE_PRESENT_UNVERIFIED |
-| 42 | Mobile | Capacitor | PLANNED |
-| 43 | Mobile | React Native | PLANNED |
+| 41 | Mobile | Responsive baseline | PARTIAL_TESTED |
+| 42 | Mobile | Capacitor | SOURCE_PRESENT_UNVERIFIED |
+| 43 | Mobile | React Native | SOURCE_PRESENT_UNVERIFIED |
 | 44 | Mobile | Expo | PLANNED |
 | 45 | Mobile | Device tests | PLANNED |
 | 46 | Graphics | Injected Three.js adapter | BASELINE_TESTED |
-| 47 | Graphics | Real scene | SOURCE_PRESENT_UNVERIFIED |
-| 48 | Graphics | WebGL tests | SOURCE_PRESENT_UNVERIFIED |
+| 47 | Graphics | Real scene | BASELINE_TESTED |
+| 48 | Graphics | WebGL tests | PARTIAL_TESTED |
 | 49 | Graphics | WebGPU fallback | PLANNED |
 | 50 | Graphics | WebXR | PLANNED |
 | 51 | API | Health and errors | BASELINE_TESTED |
@@ -72,7 +72,7 @@
 | 66 | SDK | Plugin registry | BASELINE_TESTED |
 | 67 | SDK | Permission gate | BASELINE_TESTED |
 | 68 | SDK | Versioned manifest | BASELINE_TESTED |
-| 69 | SDK | Isolation | PLANNED |
+| 69 | SDK | Isolation | SOURCE_PRESENT_UNVERIFIED |
 | 70 | SDK | Publishing | PLANNED |
 | 71 | CLI | Runtime command | BASELINE_TESTED |
 | 72 | CLI | Offline echo | BASELINE_TESTED |
@@ -83,7 +83,7 @@
 | 77 | Security | Loopback and CSP | BASELINE_TESTED |
 | 78 | Security | Threat model | SOURCE_PRESENT_UNVERIFIED |
 | 79 | Security | Dependency audit | PLANNED |
-| 80 | Security | Fuzz and isolation | PLANNED |
+| 80 | Security | Fuzz and isolation | SOURCE_PRESENT_UNVERIFIED |
 | 81 | Performance | Microbenchmark | BASELINE_TESTED |
 | 82 | Performance | Baseline | PLANNED |
 | 83 | Performance | Workers | PLANNED |
@@ -92,12 +92,12 @@
 | 86 | Testing | Unit tests | BASELINE_TESTED |
 | 87 | Testing | Syntax and roadmap checks | BASELINE_TESTED |
 | 88 | Testing | HTTP integration | BASELINE_TESTED |
-| 89 | Testing | Browser E2E | SOURCE_PRESENT_UNVERIFIED |
+| 89 | Testing | Browser E2E | BASELINE_TESTED |
 | 90 | Testing | Coverage | PLANNED |
 | 91 | DevOps | PR workflow | BASELINE_TESTED |
 | 92 | DevOps | Node matrix | BASELINE_TESTED |
 | 93 | DevOps | Deno Bun matrix | BASELINE_TESTED |
-| 94 | DevOps | SBOM and assets | PLANNED |
+| 94 | DevOps | SBOM and assets | SOURCE_PRESENT_UNVERIFIED |
 | 95 | DevOps | Signed release | PLANNED |
 | 96 | Masterclass | Bilingual quickstart | SOURCE_PRESENT_UNVERIFIED |
 | 97 | Masterclass | SVG README | SOURCE_PRESENT_UNVERIFIED |

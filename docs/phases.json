@@ -77,36 +77,43 @@
     "id": 11,
     "area": "Frontend",
     "task": "Responsive studio",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "source only; browser not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "source only; browser not run",
+    "evidence": "Responsive browser 390px",
+    "baselineRun": 49449966052
   },
   {
     "id": 12,
     "area": "Frontend",
     "task": "JSON formatter",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "source only; browser not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "source only; browser not run",
+    "evidence": "Monaco JSON validation",
+    "baselineRun": 49449966052
   },
   {
     "id": 13,
     "area": "Frontend",
     "task": "React",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Wave 03 source; new CI/browser/native acceptance pending"
+    "status": "BASELINE_TESTED",
+    "evidence": "React browser counter",
+    "baselineRun": 49449966052
   },
   {
     "id": 14,
     "area": "Frontend",
     "task": "Vue",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Wave 03 source; new CI/browser/native acceptance pending"
+    "status": "BASELINE_TESTED",
+    "evidence": "Vue browser counter",
+    "baselineRun": 49449966052
   },
   {
     "id": 15,
     "area": "Frontend",
     "task": "Angular Svelte Solid",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Angular and Svelte sources; SolidJS still open"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Angular and Svelte counters; SolidJS not run",
+    "baselineRun": 49449966052
   },
   {
     "id": 16,
@@ -154,7 +161,7 @@
     "area": "Bots",
     "task": "Signature verification",
     "status": "PARTIAL_TESTED",
-    "evidence": "Prior Ed25519 test; bounded single-process replay guard now configured",
+    "evidence": "Wave 03 three replay tests passed; distributed protection remains open",
     "baselineRun": 49403255987
   },
   {
@@ -194,7 +201,7 @@
     "area": "AI and MCP",
     "task": "MCP transport and lifecycle",
     "status": "PARTIAL_TESTED",
-    "evidence": "Legacy stdio previously tested; official SDK modern smoke now configured",
+    "evidence": "Wave 03 official MCP 2026-07-28 stdio roundtrip passed; full conformance open",
     "baselineRun": 49403255987
   },
   {
@@ -248,20 +255,22 @@
     "id": 36,
     "area": "Desktop",
     "task": "Desktop design",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Desktop architecture and local asset protocol"
   },
   {
     "id": 37,
     "area": "Desktop",
     "task": "Electron",
     "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Electron entry source only; native build not run"
+    "evidence": "Linux Electron bundle + sandboxed renderer smoke configured; new CI pending"
   },
   {
     "id": 38,
     "area": "Desktop",
     "task": "Tauri",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Tauri Rust source and opt-in build gate"
   },
   {
     "id": 39,
@@ -279,20 +288,24 @@
     "id": 41,
     "area": "Mobile",
     "task": "Responsive baseline",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "CSS source only; device not run"
+    "status": "PARTIAL_TESTED",
+    "previousEvidence": "CSS source only; device not run",
+    "evidence": "Responsive browser 390px; no native device",
+    "baselineRun": 49449966052
   },
   {
     "id": 42,
     "area": "Mobile",
     "task": "Capacitor",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Capacitor Android manifest and opt-in build gate"
   },
   {
     "id": 43,
     "area": "Mobile",
     "task": "React Native",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "React Native renderer and opt-in Android build gate"
   },
   {
     "id": 44,
@@ -317,15 +330,17 @@
     "id": 47,
     "area": "Graphics",
     "task": "Real scene",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Wave 03 source; new CI/browser/native acceptance pending"
+    "status": "BASELINE_TESTED",
+    "evidence": "Three.js scene software WebGL",
+    "baselineRun": 49449966052
   },
   {
     "id": 48,
     "area": "Graphics",
     "task": "WebGL tests",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Software WebGL smoke configured; physical GPU remains open"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Software WebGL only",
+    "baselineRun": 49449966052
   },
   {
     "id": 49,
@@ -464,7 +479,8 @@
     "id": 69,
     "area": "SDK",
     "task": "Isolation",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Fixed-operation process isolation; not arbitrary plugin sandbox"
   },
   {
     "id": 70,
@@ -537,7 +553,8 @@
     "id": 80,
     "area": "Security",
     "task": "Fuzz and isolation",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Worker negative-input tests; no full fuzzing or OS sandbox"
   },
   {
     "id": 81,
@@ -596,8 +613,9 @@
     "id": 89,
     "area": "Testing",
     "task": "Browser E2E",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Wave 03 source; new CI/browser/native acceptance pending"
+    "status": "BASELINE_TESTED",
+    "evidence": "Browser smoke: counters, Monaco, Three.js disposal",
+    "baselineRun": 49449966052
   },
   {
     "id": 90,
@@ -631,7 +649,8 @@
     "id": 94,
     "area": "DevOps",
     "task": "SBOM and assets",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Linux bundle script; SBOM still missing"
   },
   {
     "id": 95,

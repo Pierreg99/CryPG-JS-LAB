@@ -36,3 +36,12 @@ Further framework, native and GPU lessons remain open.
 5. Test duplicate signatures and explain bounded cache and multi-instance risks.
 6. Write desktop/mobile acceptance criteria; never mark an untested platform complete.
 
+
+
+## Wave 04 — Native engineering
+1. Replay the studio lock using npm ci; distinguish direct and transitive pins.
+2. Inspect the Electron bundle, renderer isolation and local asset scheme.
+3. Test allowed SDK sum and denied arbitrary commands.
+4. Choose one native build gate; distinguish compilation, installation and device acceptance.
+5. Run the GPU evidence check and reject software renderers.
+

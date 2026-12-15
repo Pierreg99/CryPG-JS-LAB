@@ -36,3 +36,12 @@ Weitere Framework-, native und GPU-Lektionen bleiben offen.
 5. Replay-Guard mit doppelter Signatur testen; Cache-Grenze und Mehrinstanzrisiko erläutern.
 6. Desktop/Mobile-Abnahmeplan schreiben; keine ungetestete Plattform als fertig markieren.
 
+
+
+## Wave 04 — Native Engineering
+1. Studio-Lock reproduzieren und npm ci ausführen; direkte und transitive Pins erklären.
+2. Electron-Bundle prüfen, Renderer-Isolation und lokale Asset-URL untersuchen.
+3. SDK-Worker mit erlaubter Summe und abgelehntem Befehl testen.
+4. Einen nativen Build-Gate wählen; Build, Installation und Geräteabnahme unterscheiden.
+5. GPU-Nachweis durchführen und Software-Renderer ablehnen.
+

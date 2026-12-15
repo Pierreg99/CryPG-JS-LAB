@@ -59,8 +59,27 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Resolve or replay studio lock
+        run: |
+          if test -f package-lock.json; then npm ci --ignore-scripts --no-audit --no-fund; else npm install --ignore-scripts --no-audit --no-fund && npm ci --ignore-scripts --no-audit --no-fund; fi
+      - name: Emit studio lock for review
+        working-directory: .
+        run: node scripts/emit-lock.mjs labs/studio/package-lock.json
       - run: npm run build
       - run: npm run mcp:smoke
       - run: npm run smoke
+
+      - name: Install pinned Electron and replay lock
+        working-directory: labs/desktop/electron
+        run: |
+          if test -f package-lock.json; then npm ci --ignore-scripts --no-audit --no-fund; else npm install --ignore-scripts --no-audit --no-fund && npm ci --ignore-scripts --no-audit --no-fund; fi
+          npm rebuild electron
+      - name: Emit Electron lock for review
+        working-directory: .
+        run: node scripts/emit-lock.mjs labs/desktop/electron/package-lock.json
+      - name: Linux Electron native bundle and smoke
+        working-directory: labs/desktop/electron
+        run: |
+          npm run bundle
+          timeout 40s xvfb-run -a ./out/js-om-linux-x64/electron --js-om-smoke
 

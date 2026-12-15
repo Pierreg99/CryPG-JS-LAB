@@ -113,3 +113,65 @@ No native build, live paid provider, public bot, real GPU or full MCP conformanc
 | 98 | Agent profiles | source inspected; no complete runtime acceptance |
 
 Wave 03 candidates await new commit CI. See [wave details](wave-03.md).
+
+
+## Wave 03 reconciliation
+
+[CI 49449966052](https://github.com/Pierreg99/JS-OM/actions/runs/49449966052). All 54 source phases reviewed against existing scoped evidence; no blanket product acceptance.
+
+| ID | Task | Evidence |
+|---:|---|---|
+| 1 | Registry and validation | Prior scoped CI |
+| 2 | ESM exports | Prior scoped CI |
+| 3 | Async task budget | Prior scoped CI |
+| 4 | CommonJS bridge | Prior scoped CI |
+| 6 | Detection | Prior scoped CI |
+| 7 | Node HTTP entry | Prior scoped CI |
+| 8 | Deno HTTP entry | Prior scoped CI |
+| 9 | Bun HTTP entry | Prior scoped CI |
+| 10 | Real runtime matrix | Prior scoped CI |
+| 11 | Responsive studio | Responsive browser 390px |
+| 12 | JSON formatter | Monaco JSON validation |
+| 13 | React | React browser counter |
+| 14 | Vue | Vue browser counter |
+| 15 | Angular Svelte Solid | Angular and Svelte counters; SolidJS not run |
+| 16 | Local HTTP server | Prior scoped CI |
+| 17 | Static allowlist | Prior scoped CI |
+| 21 | Discord pure handler | Prior scoped CI |
+| 22 | Signature verification | Three replay tests; local only |
+| 26 | Offline agent | Prior scoped CI |
+| 27 | Local JSON-RPC tools | Prior scoped CI |
+| 28 | MCP transport and lifecycle | Modern SDK roundtrip; partial |
+| 29 | Provider approval and costs | Broader acceptance open |
+| 31 | Movement simulation | Prior scoped CI |
+| 32 | Game loop and input | Prior scoped CI |
+| 37 | Electron | Broader acceptance open |
+| 41 | Responsive baseline | Responsive browser 390px; no native device |
+| 46 | Injected Three.js adapter | Prior scoped CI |
+| 47 | Real scene | Three.js scene software WebGL |
+| 48 | WebGL tests | Software WebGL only |
+| 51 | Health and errors | Prior scoped CI |
+| 56 | Memory store | Prior scoped CI |
+| 57 | SQLite | Prior scoped CI |
+| 61 | Sequential tasks | Prior scoped CI |
+| 62 | Cancellation | Prior scoped CI |
+| 63 | Scheduler | Broader acceptance open |
+| 66 | Plugin registry | Prior scoped CI |
+| 67 | Permission gate | Prior scoped CI |
+| 68 | Versioned manifest | Prior scoped CI |
+| 71 | Runtime command | Prior scoped CI |
+| 72 | Offline echo | Prior scoped CI |
+| 76 | Payload and permission checks | Prior scoped CI |
+| 77 | Loopback and CSP | Prior scoped CI |
+| 78 | Threat model | Broader acceptance open |
+| 81 | Microbenchmark | Prior scoped CI |
+| 86 | Unit tests | Prior scoped CI |
+| 87 | Syntax and roadmap checks | Prior scoped CI |
+| 88 | HTTP integration | Prior scoped CI |
+| 89 | Browser E2E | Browser smoke: counters, Monaco, Three.js disposal |
+| 91 | PR workflow | Prior scoped CI |
+| 92 | Node matrix | Prior scoped CI |
+| 93 | Deno Bun matrix | Prior scoped CI |
+| 96 | Bilingual quickstart | Broader acceptance open |
+| 97 | SVG README | Broader acceptance open |
+| 98 | Agent profiles | Broader acceptance open |
