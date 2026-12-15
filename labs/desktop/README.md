@@ -1,0 +1,2 @@
+# Desktop lab
+Electron Linux x64: build studio, install pinned Electron with npm ci when lock exists, ./node_modules/.bin/install-electron, npm run bundle, launch out/js-om-linux-x64/electron. CI uses Xvfb and checks React counter and absent renderer require. No installer/signature claim. Tauri source uses local assets and no application commands; Angular JIT may be blocked by strict CSP. Native extended gate is opt-in.

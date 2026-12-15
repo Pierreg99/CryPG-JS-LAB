@@ -1,0 +1,2 @@
+# Optional JS-OM Studio Lab
+Node 24. Run npm install --ignore-scripts, npm run build, npm run preview. Browser smoke uses an installed Chrome via CHROME_BIN; CI uses Linux headless software WebGL. npm run mcp:smoke verifies official SDK client/server over local stdio. Angular uses JIT for teaching only. No external API or credentials. Direct pins are not a complete transitive lock; CI install is a development check, not release provenance.

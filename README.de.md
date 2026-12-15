@@ -19,3 +19,18 @@ Node.js ab 22: `npm run check`, `npm test`, `npm start`. Studio: http://127.0.0.
 Deno/Bun HTTP-Smoke-Tests, lokaler MCP-stdio-Subset (2025-11-25), Discord-Signaturprüfung, Budgetreservierung, SQLite, abbrechbare Workflows und SDK-Manifeste. Keine Live-Provider oder vollständige MCP-Konformität. Node 22 mit aktuellem Patch oder 24 für node:sqlite.
 
 [Plattformplanung](docs/platforms.md) · [Abnahmen](docs/acceptance.md) · [Bedrohungsmodell](docs/threat-model.md).
+
+## Wave 03 — Studio und modernes MCP
+[![Framework Studio](assets/icons/studiolab.svg)](labs/studio/) · [Abnahmen](docs/acceptance.md) · [Wave 03](docs/wave-03.md)
+
+Optionales Labor (Node 24): `cd labs/studio && npm install --ignore-scripts && npm run build && npm run preview`. React, Vue, Svelte, Angular JIT, Monaco JSON, Three.js. MCP-v2-Roundtrip: `npm run mcp:smoke`. Browser-Nachweise per CI; Electron nur Quellcode, native Builds offen.
+
+## Wave 04 — Native Lab
+[Desktop](labs/desktop/) · [Mobile](labs/mobile/) · [Nachweise](docs/wave-04.md) · [Native CI](.github/workflows/native-opt-in.yml)
+
+Linux-Electron-Bundle und Smoke-Test, feste SDK-Worker-Operationen sowie Tauri/Capacitor/React-Native-Android-Gates. Native Abnahme nur anhand der CI-Nachweise. Hardware-GPU-Test separat.
+
+
+## Wave 05 — Native Abnahmewarteschlange
+[Native Nachweise](docs/wave-05.md) · [CI](.github/workflows/ci.yml)
+Electron-Sandbox-Korrektur und sequenzielle Tauri/Capacitor/React-Native-Debug-Builds; Abnahme ausschließlich anhand tatsächlicher CI-Nachweise.

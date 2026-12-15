@@ -1,0 +1,2 @@
+import {McpServer} from '@modelcontextprotocol/server';import {serveStdio} from '@modelcontextprotocol/server/stdio';import * as z from 'zod/v4';
+serveStdio(()=>{const server=new McpServer({name:'js-om-local-lab',version:'0.3.0'});server.registerTool('echo',{description:'Offline echo',inputSchema:z.object({text:z.string().max(2000)})},async({text})=>({content:[{type:'text',text}]}));return server;});

@@ -24,8 +24,9 @@
     "id": 4,
     "area": "Core",
     "task": "CommonJS bridge",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "CommonJS bridge"
+    "status": "BASELINE_TESTED",
+    "evidence": "CommonJS bridge",
+    "baselineRun": 49403255987
   },
   {
     "id": 5,
@@ -44,75 +45,91 @@
     "id": 7,
     "area": "Runtime",
     "task": "Node HTTP entry",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "syntax only; HTTP not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "syntax only; HTTP not run",
+    "baselineRun": 49403255987
   },
   {
     "id": 8,
     "area": "Runtime",
     "task": "Deno HTTP entry",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "syntax only; real Deno not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "syntax only; real Deno not run",
+    "baselineRun": 49403255987
   },
   {
     "id": 9,
     "area": "Runtime",
     "task": "Bun HTTP entry",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "syntax only; real Bun not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "syntax only; real Bun not run",
+    "baselineRun": 49403255987
   },
   {
     "id": 10,
     "area": "Runtime",
     "task": "Real runtime matrix",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "portable runtime + HTTP smoke"
+    "status": "BASELINE_TESTED",
+    "evidence": "portable runtime + HTTP smoke",
+    "baselineRun": 49403255987
   },
   {
     "id": 11,
     "area": "Frontend",
     "task": "Responsive studio",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "source only; browser not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "source only; browser not run",
+    "evidence": "Responsive browser 390px",
+    "baselineRun": 49449966052
   },
   {
     "id": 12,
     "area": "Frontend",
     "task": "JSON formatter",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "source only; browser not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "source only; browser not run",
+    "evidence": "Monaco JSON validation",
+    "baselineRun": 49449966052
   },
   {
     "id": 13,
     "area": "Frontend",
     "task": "React",
-    "status": "PLANNED"
+    "status": "BASELINE_TESTED",
+    "evidence": "React browser counter",
+    "baselineRun": 49449966052
   },
   {
     "id": 14,
     "area": "Frontend",
     "task": "Vue",
-    "status": "PLANNED"
+    "status": "BASELINE_TESTED",
+    "evidence": "Vue browser counter",
+    "baselineRun": 49449966052
   },
   {
     "id": 15,
     "area": "Frontend",
     "task": "Angular Svelte Solid",
-    "status": "PLANNED"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Angular and Svelte counters; SolidJS not run",
+    "baselineRun": 49449966052
   },
   {
     "id": 16,
     "area": "Backend",
     "task": "Local HTTP server",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "syntax only; HTTP not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "syntax only; HTTP not run",
+    "baselineRun": 49403255987
   },
   {
     "id": 17,
     "area": "Backend",
     "task": "Static allowlist",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "source only; HTTP not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "source only; HTTP not run",
+    "baselineRun": 49403255987
   },
   {
     "id": 18,
@@ -143,8 +160,9 @@
     "id": 22,
     "area": "Bots",
     "task": "Signature verification",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Ed25519 tamper and age test; replay cache still absent"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Wave 03 three replay tests passed; distributed protection remains open",
+    "baselineRun": 49403255987
   },
   {
     "id": 23,
@@ -182,15 +200,17 @@
     "id": 28,
     "area": "AI and MCP",
     "task": "MCP transport and lifecycle",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "legacy 2025-11-25 stdio handshake and subprocess; full/latest MCP and SDK interop open"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Wave 03 official MCP 2026-07-28 stdio roundtrip passed; full conformance open",
+    "baselineRun": 49403255987
   },
   {
     "id": 29,
     "area": "AI and MCP",
     "task": "Provider approval and costs",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "local authorization and reservation only; provider billing reconciliation open"
+    "status": "PARTIAL_TESTED",
+    "evidence": "local authorization and reservation only; provider billing reconciliation open",
+    "baselineRun": 49403255987
   },
   {
     "id": 30,
@@ -209,8 +229,9 @@
     "id": 32,
     "area": "Games",
     "task": "Game loop and input",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "game loop simulated frame test"
+    "status": "BASELINE_TESTED",
+    "evidence": "game loop simulated frame test",
+    "baselineRun": 49403255987
   },
   {
     "id": 33,
@@ -234,19 +255,22 @@
     "id": 36,
     "area": "Desktop",
     "task": "Desktop design",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Desktop architecture and local asset protocol"
   },
   {
     "id": 37,
     "area": "Desktop",
     "task": "Electron",
-    "status": "PLANNED"
+    "status": "PARTIAL_TESTED",
+    "evidence": "CI 49451536598 native bundle created; start failed due to SUID sandbox helper permissions; correction pending"
   },
   {
     "id": 38,
     "area": "Desktop",
     "task": "Tauri",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Wave 05 sequential reusable CI build gate; actual build result pending"
   },
   {
     "id": 39,
@@ -258,26 +282,31 @@
     "id": 40,
     "area": "Desktop",
     "task": "Native tests",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Electron renderer smoke plus native Tauri executable/APK structural acceptance gates; actual results pending"
   },
   {
     "id": 41,
     "area": "Mobile",
     "task": "Responsive baseline",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "CSS source only; device not run"
+    "status": "PARTIAL_TESTED",
+    "previousEvidence": "CSS source only; device not run",
+    "evidence": "Responsive browser 390px; no native device",
+    "baselineRun": 49449966052
   },
   {
     "id": 42,
     "area": "Mobile",
     "task": "Capacitor",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Wave 05 sequential reusable CI build gate; actual build result pending"
   },
   {
     "id": 43,
     "area": "Mobile",
     "task": "React Native",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Wave 05 sequential reusable CI build gate; actual build result pending"
   },
   {
     "id": 44,
@@ -302,13 +331,17 @@
     "id": 47,
     "area": "Graphics",
     "task": "Real scene",
-    "status": "PLANNED"
+    "status": "BASELINE_TESTED",
+    "evidence": "Three.js scene software WebGL",
+    "baselineRun": 49449966052
   },
   {
     "id": 48,
     "area": "Graphics",
     "task": "WebGL tests",
-    "status": "PLANNED"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Software WebGL only",
+    "baselineRun": 49449966052
   },
   {
     "id": 49,
@@ -364,8 +397,9 @@
     "id": 57,
     "area": "Database",
     "task": "SQLite",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "real node:sqlite in-memory prepared statements"
+    "status": "BASELINE_TESTED",
+    "evidence": "real node:sqlite in-memory prepared statements",
+    "baselineRun": 49403255987
   },
   {
     "id": 58,
@@ -396,15 +430,17 @@
     "id": 62,
     "area": "Automation",
     "task": "Cancellation",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "workflow cancellation between tasks"
+    "status": "BASELINE_TESTED",
+    "evidence": "workflow cancellation between tasks",
+    "baselineRun": 49403255987
   },
   {
     "id": 63,
     "area": "Automation",
     "task": "Scheduler",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "due job selection only; autonomous scheduler open"
+    "status": "PARTIAL_TESTED",
+    "evidence": "due job selection only; autonomous scheduler open",
+    "baselineRun": 49403255987
   },
   {
     "id": 64,
@@ -436,14 +472,16 @@
     "id": 68,
     "area": "SDK",
     "task": "Versioned manifest",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "manifest validator"
+    "status": "BASELINE_TESTED",
+    "evidence": "manifest validator",
+    "baselineRun": 49403255987
   },
   {
     "id": 69,
     "area": "SDK",
     "task": "Isolation",
-    "status": "PLANNED"
+    "status": "PARTIAL_TESTED",
+    "evidence": "30/30 CI regression, four fixed-operation subprocess checks; arbitrary code/OS sandbox not implemented"
   },
   {
     "id": 70,
@@ -462,8 +500,9 @@
     "id": 72,
     "area": "CLI",
     "task": "Offline echo",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "source only; CLI echo not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "source only; CLI echo not run",
+    "baselineRun": 49403255987
   },
   {
     "id": 73,
@@ -494,8 +533,9 @@
     "id": 77,
     "area": "Security",
     "task": "Loopback and CSP",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "previousEvidence": "source only; HTTP not run"
+    "status": "BASELINE_TESTED",
+    "previousEvidence": "source only; HTTP not run",
+    "baselineRun": 49403255987
   },
   {
     "id": 78,
@@ -514,7 +554,8 @@
     "id": 80,
     "area": "Security",
     "task": "Fuzz and isolation",
-    "status": "PLANNED"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Negative worker tests passed; broad fuzz/OS isolation pending"
   },
   {
     "id": 81,
@@ -565,14 +606,17 @@
     "id": 88,
     "area": "Testing",
     "task": "HTTP integration",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "loopback HTTP smoke"
+    "status": "BASELINE_TESTED",
+    "evidence": "loopback HTTP smoke",
+    "baselineRun": 49403255987
   },
   {
     "id": 89,
     "area": "Testing",
     "task": "Browser E2E",
-    "status": "PLANNED"
+    "status": "BASELINE_TESTED",
+    "evidence": "Browser smoke: counters, Monaco, Three.js disposal",
+    "baselineRun": 49449966052
   },
   {
     "id": 90,
@@ -598,14 +642,16 @@
     "id": 93,
     "area": "DevOps",
     "task": "Deno Bun matrix",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Deno/Bun compatibility workflow"
+    "status": "BASELINE_TESTED",
+    "evidence": "Deno/Bun compatibility workflow",
+    "baselineRun": 49403255987
   },
   {
     "id": 94,
     "area": "DevOps",
     "task": "SBOM and assets",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Linux Electron bundle built on run 49451536598; native runtime, SBOM and release signing open"
   },
   {
     "id": 95,
