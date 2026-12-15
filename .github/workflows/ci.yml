@@ -75,5 +75,29 @@ jobs:
         working-directory: labs/desktop/electron
         run: |
           npm run bundle
+          # Configure the official Chromium helper on this ephemeral hosted runner only.
+          helper=./out/js-om-linux-x64/chrome-sandbox
+          test -f "$helper" && test ! -L "$helper"
+          sudo chown root:root "$helper"
+          sudo chmod 4755 "$helper"
+          test "$(stat -c '%u:%a' "$helper")" = '0:4755'
           timeout 40s xvfb-run -a ./out/js-om-linux-x64/electron --js-om-smoke
 
+  tauri-linux:
+    needs: studio
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'feat/js-om-studio-mcp' && github.event.pull_request.head.repo.full_name == github.repository
+    uses: ./.github/workflows/native-opt-in.yml
+    with:
+      target: tauri-linux
+  capacitor-android:
+    needs: [studio, tauri-linux]
+    if: always() && needs.studio.result == 'success' && github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'feat/js-om-studio-mcp' && github.event.pull_request.head.repo.full_name == github.repository
+    uses: ./.github/workflows/native-opt-in.yml
+    with:
+      target: capacitor-android
+  react-native-android:
+    needs: [studio, capacitor-android]
+    if: always() && needs.studio.result == 'success' && github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'feat/js-om-studio-mcp' && github.event.pull_request.head.repo.full_name == github.repository
+    uses: ./.github/workflows/native-opt-in.yml
+    with:
+      target: react-native-android

@@ -175,3 +175,6 @@ Wave 03 candidates await new commit CI. See [wave details](wave-03.md).
 | 96 | Bilingual quickstart | Broader acceptance open |
 | 97 | SVG README | Broader acceptance open |
 | 98 | Agent profiles | Broader acceptance open |
+
+## Wave 04 correction evidence / Wave 05 preflight
+[49451536598](https://github.com/Pierreg99/JS-OM/actions/runs/49451536598) at 053e8ea: node matrix and Deno/Bun passed; both committed lockfiles replayed, Vite/browser/MCP regression passed, Linux Electron package built; launch failed with Chromium sandbox-helper permissions. Phase 37 remains partial. Phases 69/80 have bounded subprocess evidence only. Phase 40 has native smoke/build inspection source; 38/42/43 await build logs. See [Wave 05](wave-05.md).

@@ -1,5 +1,10 @@
 name: Native extended gate
 on:
+  workflow_call:
+    inputs:
+      target:
+        required: true
+        type: string
   workflow_dispatch:
     inputs:
       target:
@@ -15,39 +20,51 @@ concurrency:
 jobs:
   native:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 18
     steps:
+      - name: Validate target
+        env:
+          NATIVE_TARGET: ${{ inputs.target }}
+        run: |
+          case "$NATIVE_TARGET" in tauri-linux|capacitor-android|react-native-android) ;; *) exit 2 ;; esac
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - uses: actions/setup-java@v4
+        if: inputs.target != 'tauri-linux'
         with:
           distribution: temurin
-          java-version: 21
-      - name: Studio build
+          java-version: ${{ inputs.target == 'react-native-android' && '17' || '21' }}
+      - name: Studio build from checked-in lock
         if: inputs.target != 'react-native-android'
         working-directory: labs/studio
         run: |
-          if test -f package-lock.json; then npm ci --ignore-scripts; else npm install --ignore-scripts; fi
+          npm ci --ignore-scripts --no-audit --no-fund
           npm run build
       - name: Tauri Linux debug build
         if: inputs.target == 'tauri-linux'
         run: |
           sudo apt-get update
-          sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev patchelf
+          sudo apt-get install -y --no-install-recommends libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev patchelf
+          python3 scripts/prepare-tauri-icon.py
           CARGO_BUILD_JOBS=2 cargo build --manifest-path labs/desktop/tauri/src-tauri/Cargo.toml
-          test -x labs/desktop/tauri/src-tauri/target/debug/js-om-tauri
+          bin=labs/desktop/tauri/src-tauri/target/debug/js-om-tauri
+          test -x "$bin"
+          file "$bin"
+          sha256sum "$bin"
+          echo "Tauri Linux native debug executable built"
       - name: Capacitor Android debug APK
         if: inputs.target == 'capacitor-android'
         working-directory: labs/mobile/capacitor
         run: |
-          npm install --ignore-scripts
+          npm install --ignore-scripts --no-audit --no-fund
+          npm ci --ignore-scripts --no-audit --no-fund
           npx --no-install cap add android
           npx --no-install cap sync android
           cd android
           ./gradlew --no-daemon --max-workers=2 assembleDebug
-          test -s app/build/outputs/apk/debug/app-debug.apk
+          python3 "$GITHUB_WORKSPACE/scripts/check-apk.py" app/build/outputs/apk/debug/app-debug.apk capacitor
       - name: React Native Android debug APK
         if: inputs.target == 'react-native-android'
         run: |
@@ -56,8 +73,7 @@ jobs:
           npx --yes @react-native-community/cli@20.0.2 init JSOMNative --version 0.83.10 --skip-install --skip-git-init
           cp "$GITHUB_WORKSPACE/labs/mobile/react-native/App.tsx" JSOMNative/App.tsx
           cd JSOMNative
-          npm install
+          npm install --no-audit --no-fund
           cd android
           ./gradlew --no-daemon --max-workers=2 assembleDebug
-          test -s app/build/outputs/apk/debug/app-debug.apk
-
+          python3 "$GITHUB_WORKSPACE/scripts/check-apk.py" app/build/outputs/apk/debug/app-debug.apk react-native

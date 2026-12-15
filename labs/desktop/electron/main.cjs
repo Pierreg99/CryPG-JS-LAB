@@ -14,6 +14,7 @@ app.whenReady().then(async()=>{
  while(Date.now()<deadline){ready=await win.webContents.executeJavaScript("document.querySelector('#status')?.textContent==='Ready: react' && !!document.querySelector('#workspace button')");if(ready)break;await new Promise(r=>setTimeout(r,100));}
  if(!ready)throw Error('Electron renderer not ready');await win.webContents.executeJavaScript("document.querySelector('#workspace button').click()");await new Promise(r=>setTimeout(r,300));
  if(!await win.webContents.executeJavaScript("document.querySelector('#workspace button')?.textContent==='React count: 1' && typeof require==='undefined'"))throw Error('Electron counter or isolation check failed');
+ const prefs=win.webContents.getLastWebPreferences();if(!prefs.sandbox||!prefs.contextIsolation||prefs.nodeIntegration)throw Error('Renderer security preferences failed');
  console.log('Electron native bundle renderer and counter passed; sandbox enabled');app.exit(0);}
 }).catch(e=>{console.error(e);app.exit(1);});
 app.on('window-all-closed',()=>app.quit());

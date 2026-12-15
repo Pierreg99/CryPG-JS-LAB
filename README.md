@@ -53,3 +53,7 @@ Optional isolated lab (Node 24): `cd labs/studio && npm install --ignore-scripts
 
 Linux Electron bundle and smoke, fixed SDK worker operations and opt-in Tauri/Capacitor/React Native Android gates. Native acceptance requires actual CI evidence; hardware GPU checked separately.
 
+
+## Wave 05 — Native validation queue
+[Native evidence](docs/wave-05.md) · [CI](.github/workflows/ci.yml)
+Electron sandbox-helper correction and sequential Tauri/Capacitor/React Native debug gates; only commit-pinned logs can establish acceptance.

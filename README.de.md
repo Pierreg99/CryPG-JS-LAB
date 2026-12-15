@@ -30,3 +30,7 @@ Optionales Labor (Node 24): `cd labs/studio && npm install --ignore-scripts && n
 
 Linux-Electron-Bundle und Smoke-Test, feste SDK-Worker-Operationen sowie Tauri/Capacitor/React-Native-Android-Gates. Native Abnahme nur anhand der CI-Nachweise. Hardware-GPU-Test separat.
 
+
+## Wave 05 — Native Abnahmewarteschlange
+[Native Nachweise](docs/wave-05.md) · [CI](.github/workflows/ci.yml)
+Electron-Sandbox-Korrektur und sequenzielle Tauri/Capacitor/React-Native-Debug-Builds; Abnahme ausschließlich anhand tatsächlicher CI-Nachweise.

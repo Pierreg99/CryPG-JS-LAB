@@ -1,6 +1,6 @@
 # JS-OM — 100 phases / 100 Phasen
 
-Statuses are scoped evidence, not release acceptance. See [Wave 04](docs/wave-04.md).
+Statuses are scoped evidence, not release acceptance. See [Wave 05](docs/wave-05.md).
 
 | ID | Area | Task | Status |
 |---:|---|---|---|
@@ -40,10 +40,10 @@ Statuses are scoped evidence, not release acceptance. See [Wave 04](docs/wave-04
 | 34 | Games | Babylon Pixi | PLANNED |
 | 35 | Games | Game acceptance | PLANNED |
 | 36 | Desktop | Desktop design | SOURCE_PRESENT_UNVERIFIED |
-| 37 | Desktop | Electron | SOURCE_PRESENT_UNVERIFIED |
+| 37 | Desktop | Electron | PARTIAL_TESTED |
 | 38 | Desktop | Tauri | SOURCE_PRESENT_UNVERIFIED |
 | 39 | Desktop | Installers | PLANNED |
-| 40 | Desktop | Native tests | PLANNED |
+| 40 | Desktop | Native tests | SOURCE_PRESENT_UNVERIFIED |
 | 41 | Mobile | Responsive baseline | PARTIAL_TESTED |
 | 42 | Mobile | Capacitor | SOURCE_PRESENT_UNVERIFIED |
 | 43 | Mobile | React Native | SOURCE_PRESENT_UNVERIFIED |
@@ -72,7 +72,7 @@ Statuses are scoped evidence, not release acceptance. See [Wave 04](docs/wave-04
 | 66 | SDK | Plugin registry | BASELINE_TESTED |
 | 67 | SDK | Permission gate | BASELINE_TESTED |
 | 68 | SDK | Versioned manifest | BASELINE_TESTED |
-| 69 | SDK | Isolation | SOURCE_PRESENT_UNVERIFIED |
+| 69 | SDK | Isolation | PARTIAL_TESTED |
 | 70 | SDK | Publishing | PLANNED |
 | 71 | CLI | Runtime command | BASELINE_TESTED |
 | 72 | CLI | Offline echo | BASELINE_TESTED |
@@ -83,7 +83,7 @@ Statuses are scoped evidence, not release acceptance. See [Wave 04](docs/wave-04
 | 77 | Security | Loopback and CSP | BASELINE_TESTED |
 | 78 | Security | Threat model | SOURCE_PRESENT_UNVERIFIED |
 | 79 | Security | Dependency audit | PLANNED |
-| 80 | Security | Fuzz and isolation | SOURCE_PRESENT_UNVERIFIED |
+| 80 | Security | Fuzz and isolation | PARTIAL_TESTED |
 | 81 | Performance | Microbenchmark | BASELINE_TESTED |
 | 82 | Performance | Baseline | PLANNED |
 | 83 | Performance | Workers | PLANNED |

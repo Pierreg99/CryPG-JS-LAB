@@ -262,15 +262,15 @@
     "id": 37,
     "area": "Desktop",
     "task": "Electron",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Linux Electron bundle + sandboxed renderer smoke configured; new CI pending"
+    "status": "PARTIAL_TESTED",
+    "evidence": "CI 49451536598 native bundle created; start failed due to SUID sandbox helper permissions; correction pending"
   },
   {
     "id": 38,
     "area": "Desktop",
     "task": "Tauri",
     "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Tauri Rust source and opt-in build gate"
+    "evidence": "Wave 05 sequential reusable CI build gate; actual build result pending"
   },
   {
     "id": 39,
@@ -282,7 +282,8 @@
     "id": 40,
     "area": "Desktop",
     "task": "Native tests",
-    "status": "PLANNED"
+    "status": "SOURCE_PRESENT_UNVERIFIED",
+    "evidence": "Electron renderer smoke plus native Tauri executable/APK structural acceptance gates; actual results pending"
   },
   {
     "id": 41,
@@ -298,14 +299,14 @@
     "area": "Mobile",
     "task": "Capacitor",
     "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Capacitor Android manifest and opt-in build gate"
+    "evidence": "Wave 05 sequential reusable CI build gate; actual build result pending"
   },
   {
     "id": 43,
     "area": "Mobile",
     "task": "React Native",
     "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "React Native renderer and opt-in Android build gate"
+    "evidence": "Wave 05 sequential reusable CI build gate; actual build result pending"
   },
   {
     "id": 44,
@@ -479,8 +480,8 @@
     "id": 69,
     "area": "SDK",
     "task": "Isolation",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Fixed-operation process isolation; not arbitrary plugin sandbox"
+    "status": "PARTIAL_TESTED",
+    "evidence": "30/30 CI regression, four fixed-operation subprocess checks; arbitrary code/OS sandbox not implemented"
   },
   {
     "id": 70,
@@ -553,8 +554,8 @@
     "id": 80,
     "area": "Security",
     "task": "Fuzz and isolation",
-    "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Worker negative-input tests; no full fuzzing or OS sandbox"
+    "status": "PARTIAL_TESTED",
+    "evidence": "Negative worker tests passed; broad fuzz/OS isolation pending"
   },
   {
     "id": 81,
@@ -650,7 +651,7 @@
     "area": "DevOps",
     "task": "SBOM and assets",
     "status": "SOURCE_PRESENT_UNVERIFIED",
-    "evidence": "Linux bundle script; SBOM still missing"
+    "evidence": "Linux Electron bundle built on run 49451536598; native runtime, SBOM and release signing open"
   },
   {
     "id": 95,
