@@ -372,7 +372,8 @@
     "area": "API",
     "task": "REST schema",
     "status": "PARTIAL_TESTED",
-    "evidence": "Local Node 22.16.0: OpenAPI schema response and HTTP method restrictions; server integration and schema conformance pending"
+    "evidence": "Wave 08 Request/Response tests passed on Node 22/24; Wave 09 three local Node 22.16.0 HTTP adapter tests passed. Node server wiring added, full application CI pending; full protocol/schema conformance open.",
+    "baselineRun": 49456538169
   },
   {
     "id": 53,
@@ -391,7 +392,8 @@
     "area": "API",
     "task": "RPC",
     "status": "PARTIAL_TESTED",
-    "evidence": "Local Node 22.16.0: fixed echo/sum JSON-RPC subset, errors, byte limit and UTF-8 tests; transport integration and full protocol pending"
+    "evidence": "Wave 08 Request/Response tests passed on Node 22/24; Wave 09 three local Node 22.16.0 HTTP adapter tests passed. Node server wiring added, full application CI pending; full protocol/schema conformance open.",
+    "baselineRun": 49456538169
   },
   {
     "id": 56,
@@ -605,8 +607,8 @@
     "task": "Unit tests",
     "status": "BASELINE_TESTED",
     "previousEvidence": "13 Node unit tests",
-    "evidence": "Node 22: 34 tests passed, zero failures",
-    "baselineRun": 49455812485
+    "evidence": "Node 22 and 24: 38 tests passed each, zero failures",
+    "baselineRun": 49456538169
   },
   {
     "id": 87,

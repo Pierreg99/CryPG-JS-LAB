@@ -1,6 +1,6 @@
 # JS-OM — 100 phases / 100 Phasen
 
-Statuses are scoped evidence, not release acceptance. See [Wave 05](docs/wave-05.md) and [Wave 06](docs/wave-06.md), CI 49452071055: seven successful jobs. Native build evidence is partial, not device or release acceptance.
+Statuses are scoped evidence, not release acceptance. See [Wave 05](docs/wave-05.md) and [Wave 06](docs/wave-06.md), CI 49452071055: seven successful jobs. Native build evidence is partial, not device or release acceptance. See [Wave 09](docs/wave-09.md) for current RPC transport scope.
 
 | ID | Area | Task | Status |
 |---:|---|---|---|
